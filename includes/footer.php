@@ -23,7 +23,7 @@
           </div>
         </div>
 
-        <div class="col-6 col-lg-2">
+        <div class="col-6 col-sm-4 col-lg-2">
           <h4 class="h6 fw-bold text-white mb-3">Quick Links</h4>
           <ul class="list-unstyled d-grid gap-2 mb-0">
             <li><a href="index.php#hero">Home</a></li>
@@ -35,7 +35,7 @@
           </ul>
         </div>
 
-        <div class="col-6 col-lg-2">
+        <div class="col-6 col-sm-4 col-lg-2">
           <h4 class="h6 fw-bold text-white mb-3">Our Services</h4>
           <ul class="list-unstyled d-grid gap-2 mb-0">
             <li><a href="index.php#services"><i class="bi bi-megaphone text-dy-yellow me-1 small"></i> Performance Marketing</a></li>
@@ -47,7 +47,7 @@
           </ul>
         </div>
 
-        <div class="col-6 col-lg-2">
+        <div class="col-12 col-sm-4 col-lg-2">
           <h4 class="h6 fw-bold text-white mb-3">Industry Solutions</h4>
           <ul class="list-unstyled d-grid gap-2 mb-0">
             <li><a href="index.php#case-studies"><i class="bi bi-heart-pulse text-dy-yellow me-1 small"></i> Healthcare Marketing</a></li>
@@ -59,7 +59,7 @@
           </ul>
         </div>
 
-        <div class="col-6 col-lg-3">
+        <div class="col-12 col-sm-8 col-lg-3">
           <h4 class="h6 fw-bold text-white mb-2">Let's Grow Together</h4>
           <p class="small text-white-50 mb-3">Have a project in mind? Let's discuss how we can help your business grow.</p>
           <div class="d-flex flex-wrap gap-2 mb-3">
@@ -94,7 +94,7 @@
                 Subscribe <i class="bi bi-chevron-right small"></i>
               </button>
             </form>
-            <div id="newsletterFeedback" class="small mt-2 text-end d-none"></div>
+            <div id="newsletterFeedback" class="small mt-2 text-start text-lg-end d-none"></div>
           </div>
         </div>
       </div>

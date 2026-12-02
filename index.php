@@ -224,7 +224,7 @@ require_once __DIR__ . '/includes/header.php';
           </div>
 
           <div class="col-lg-8">
-            <div class="row row-cols-1 row-cols-md-3 g-3">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
               <div class="col">
                 <div class="case-card">
                   <div class="d-flex flex-column justify-content-between">
@@ -348,7 +348,7 @@ require_once __DIR__ . '/includes/header.php';
           <p class="text-muted small mb-0">Simple. Transparent. Effective.</p>
         </div>
 
-        <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-4 position-relative" style="z-index: 2;">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4 position-relative" style="z-index: 2;">
           <div class="col">
             <div class="process-step-card">
               <span class="step-badge">01</span>
@@ -517,7 +517,7 @@ require_once __DIR__ . '/includes/header.php';
           </div>
 
           <div class="col-lg-8">
-            <div class="row row-cols-1 row-cols-md-3 g-3">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
               <div class="col">
                 <article class="insight-card d-flex flex-column justify-content-between">
                   <div>

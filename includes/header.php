@@ -35,8 +35,8 @@ $pageTitle = $pageTitle ?? 'Digiyog Technosoft — Digital Marketing & Technolog
           <span class="navbar-toggler-icon"></span>
         </button>
 
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+        <div class="collapse navbar-collapse pt-2 pt-lg-0 pb-3 pb-lg-0" id="navbarNav">
+          <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-lg-1">
             <li class="nav-item"><a class="nav-link active" href="index.php#hero">Home</a></li>
             <li class="nav-item"><a class="nav-link" href="index.php#about">About Us</a></li>
             <li class="nav-item dropdown">
@@ -55,7 +55,7 @@ $pageTitle = $pageTitle ?? 'Digiyog Technosoft — Digital Marketing & Technolog
             <li class="nav-item"><a class="nav-link" href="index.php#footer">Contact</a></li>
           </ul>
 
-          <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-3 ms-lg-3">
+          <div class="d-flex flex-column flex-lg-row align-items-start align-items-lg-center gap-2 gap-lg-3 ms-lg-3">
             <a href="tel:+918860183175" class="text-decoration-none fw-bold d-flex align-items-center gap-2 text-nowrap" style="font-size: 0.9rem; color: #0B1B36;">
               <i class="bi bi-telephone text-muted"></i> +91 88601 83175
             </a>
