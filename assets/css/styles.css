@@ -72,11 +72,13 @@ h1, h2, h3, h4, h5, h6, .font-display {
 /* Pill Buttons */
 .btn-pill {
   border-radius: 50rem;
-  padding: 0.62rem 1.35rem;
+  padding: 0.55rem 1.35rem;
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
+  line-height: 1.25;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.45rem;
   transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
@@ -218,19 +220,21 @@ h1, h2, h3, h4, h5, h6, .font-display {
 
 @keyframes floatDownToUp {
   0% {
-    transform: translateY(18px);
+    transform: translateY(12px);
   }
   50% {
-    transform: translateY(-18px);
+    transform: translateY(-12px);
   }
   100% {
-    transform: translateY(18px);
+    transform: translateY(12px);
   }
 }
 
 .hero-funnel-float {
   animation: floatDownToUp 10s ease-in-out infinite;
   will-change: transform;
+  -webkit-mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000000 72%, transparent 100%);
+  mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000000 72%, transparent 100%);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -293,8 +297,22 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 /* Client Strip */
+.clients-yellow-bar {
+  display: inline-block;
+  width: 22px;
+  height: 5px;
+  background-color: var(--dy-yellow);
+  border-radius: 2px;
+}
+
+@media (min-width: 992px) {
+  .border-end-lg {
+    border-right: 1px solid #E2E8F0;
+  }
+}
+
 .client-logo-img {
-  height: 40px;
+  height: 58px;
   width: auto;
   object-fit: contain;
   transition: transform 0.2s ease, opacity 0.2s ease;
