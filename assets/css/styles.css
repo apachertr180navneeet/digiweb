@@ -158,8 +158,18 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 .navbar-nav .nav-link.active {
-  color: var(--dy-blue);
-  font-weight: 600;
+  color: #3B38A0;
+  font-weight: 700;
+}
+
+.navbar-nav .nav-link.active::after {
+  content: "";
+  display: block;
+  width: 18px;
+  height: 3px;
+  background-color: var(--dy-yellow);
+  border-radius: 2px;
+  margin: 2px auto 0;
 }
 
 .navbar-nav .nav-link:hover {
