@@ -76,46 +76,41 @@ require_once __DIR__ . '/includes/header.php';
       <div class="container reveal">
         <div class="row align-items-center g-5">
           <div class="col-lg-5">
-            <div class="about-photo-card bg-light">
-              <img src="assets/images/about-team.png" alt="Digiyog Technosoft team collaborating" class="img-fluid w-100" style="height: 360px; object-fit: cover;">
-              <div class="about-floating-pill">
-                <i class="bi bi-lightbulb-fill text-warning fs-5"></i>
-                <span>Strategy + Creativity <br><span class="text-dy-blue">+ Technology</span> = Growth</span>
-              </div>
-            </div>
+            <img src="assets/images/about-team.png" alt="DigiYog Technosoft team collaborating — Strategy + Creativity + Technology = Growth" class="img-fluid w-100">
           </div>
 
           <div class="col-lg-7">
-            <span class="eyebrow">About Us</span>
-            <h2 class="fw-bold mb-4">Built For Brands That Want More Than Just Marketing.</h2>
+            <span class="eyebrow eyebrow-yellow" style="color: #0B1B36;">About Us</span>
+            <h2 class="fw-bold mb-4" style="color: #0B1B36;">Built For Brands That Want More Than Just Marketing.</h2>
 
             <div class="row row-cols-1 row-cols-md-3 g-3 mb-4">
               <div class="col">
-                <div class="about-mini-card d-flex align-items-start gap-2">
-                  <i class="bi bi-megaphone-fill text-dy-blue fs-5"></i>
+                <div class="about-mini-card d-flex align-items-center gap-2">
+                  <i class="bi bi-megaphone text-dy-blue fs-4 flex-shrink-0"></i>
                   <span>Anyone can run ads.</span>
                 </div>
               </div>
               <div class="col">
-                <div class="about-mini-card d-flex align-items-start gap-2">
-                  <i class="bi bi-share-fill text-dy-blue fs-5"></i>
+                <div class="about-mini-card d-flex align-items-center gap-2">
+                  <i class="bi bi-pencil text-warning fs-4 flex-shrink-0"></i>
                   <span>Anyone can post content.</span>
                 </div>
               </div>
               <div class="col">
                 <div class="about-mini-card featured d-flex align-items-start gap-2">
-                  <i class="bi bi-award-fill text-warning fs-5"></i>
-                  <span>But building a brand people remember? That's different.</span>
+                  <i class="bi bi-trophy text-warning-emphasis fs-4 flex-shrink-0"></i>
+                  <span><strong>But building a brand people remember?</strong> <span class="d-block fw-normal">That's different.</span></span>
                 </div>
               </div>
             </div>
 
             <p class="text-muted mb-3">
-              At Digiyog Technosoft, we combine creativity, technology, and strategy to help businesses attract attention, build trust, and drive measurable growth.
+              At DigiYog Technosoft, we combine creativity, technology, and strategy to help businesses attract attention, build trust, and drive measurable growth.
             </p>
-            <div class="border-start border-3 border-dark ps-3 py-1">
-              <p class="fw-semibold text-dark mb-0">
-                We don't chase trends. We create digital experiences that keep brands ahead of them.
+            <div class="about-quote-bar py-1">
+              <p class="fw-bold mb-0" style="color: #0B1B36;">
+                We don't chase trends. We create digital experiences <br class="d-none d-md-inline">
+                that keep brands ahead of them.
               </p>
             </div>
           </div>
