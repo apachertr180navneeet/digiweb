@@ -185,13 +185,58 @@ h1, h2, h3, h4, h5, h6, .font-display {
 
 /* Hero Section */
 .hero-section {
-  background: radial-gradient(circle at 76% 42%, #D7E7FF 0%, #F1F6FF 44%, #FFFFFF 100%);
-  padding: 4rem 0 3.75rem;
+  background: radial-gradient(circle at 75% 48%, #DDE9FF 0%, #EEF4FF 44%, #FFFFFF 100%);
+  padding: 3.25rem 0 3rem;
+}
+
+.hero-title {
+  color: #0B1B36;
+  font-size: clamp(2.15rem, 3.8vw, 3.15rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+.hero-title-accent {
+  color: #2B3990;
 }
 
 .text-highlight-amber {
   color: #EAB308;
   font-weight: 700;
+}
+
+.btn-hero-outline {
+  background-color: transparent;
+  color: #0B1B36;
+  border: 1.5px solid #0B1B36;
+}
+
+.btn-hero-outline:hover {
+  background-color: #0B1B36;
+  color: #ffffff;
+}
+
+@keyframes floatDownToUp {
+  0% {
+    transform: translateY(18px);
+  }
+  50% {
+    transform: translateY(-18px);
+  }
+  100% {
+    transform: translateY(18px);
+  }
+}
+
+.hero-funnel-float {
+  animation: floatDownToUp 10s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-funnel-float {
+    animation: none;
+  }
 }
 
 .hero-visual-wrap {
