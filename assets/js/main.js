@@ -21,6 +21,26 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // Scroll-reveal animation via IntersectionObserver
+  const revealItems = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && revealItems.length) {
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+    );
+
+    revealItems.forEach((el) => observer.observe(el));
+  } else {
+    revealItems.forEach((el) => el.classList.add('is-visible'));
+  }
+
   // Testimonial dot toggle
   dotItems.forEach((dot) => {
     dot.addEventListener('click', () => {
