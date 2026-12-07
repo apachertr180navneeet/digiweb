@@ -280,7 +280,7 @@ require_once __DIR__ . '/includes/header.php';
           </div>
 
           <div class="col-lg-3 text-center">
-            <img src="assets/images/why-target.png" alt="Precision marketing target" class="img-fluid mx-auto d-block why-target-img">
+            <img src="assets/images/why-target.png?v=<?= filemtime(__DIR__ . '/assets/images/why-target.png') ?>" alt="Precision marketing target" class="img-fluid mx-auto d-block why-target-img">
           </div>
 
           <div class="col-lg-5">
