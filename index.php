@@ -270,54 +270,90 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 7. Why Choose Us Section -->
-    <section id="why-us" class="py-5">
-      <div class="container py-lg-2 reveal">
+    <section id="why-us" class="py-5 why-us-section">
+      <div class="container py-lg-3 reveal">
         <div class="row align-items-center g-4">
           <div class="col-lg-4">
             <span class="eyebrow">Why Choose Us</span>
-            <h2 class="fw-bold mb-3">Why Brands Partner With <span class="text-dy-blue">Digiyog.</span></h2>
-            <p class="text-muted mb-0">Because your brand deserves more than copy-paste marketing.</p>
+            <h2 class="fw-bold mb-3">Why Brands Partner <br class="d-none d-xl-inline">With <span class="text-dy-blue">Digiyog.</span></h2>
+            <p class="text-muted mb-0" style="max-width: 310px;">Because your brand deserves more than copy-paste marketing.</p>
           </div>
 
           <div class="col-lg-3 text-center">
-            <img src="assets/images/why-target.png" alt="Precision marketing target" class="img-fluid w-75 mx-auto d-block rounded-4">
+            <img src="assets/images/why-target.png" alt="Precision marketing target" class="img-fluid mx-auto d-block why-target-img">
           </div>
 
           <div class="col-lg-5">
             <div class="row row-cols-1 row-cols-sm-2 g-3">
               <div class="col">
                 <div class="why-pill-card">
-                  <span class="why-pill-icon"><i class="bi bi-diagram-3-fill"></i></span>
+                  <span class="why-pill-icon">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
+                      <circle cx="16" cy="16" r="10" fill="#FEF08A" stroke="#78350F" stroke-width="1.6" stroke-dasharray="3 2"/>
+                      <circle cx="16" cy="16" r="4.5" fill="#FACC15" stroke="#78350F" stroke-width="1.6"/>
+                    </svg>
+                  </span>
                   <span>Strategy before execution</span>
                 </div>
               </div>
               <div class="col">
                 <div class="why-pill-card">
-                  <span class="why-pill-icon"><i class="bi bi-chat-dots-fill"></i></span>
+                  <span class="why-pill-icon">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
+                      <path d="M5 12 L16 5 L27 12 V24 C27 25.1 26.1 26 25 26 H7 C5.9 26 5 25.1 5 24 Z" fill="#FEF08A" stroke="#78350F" stroke-width="1.6" stroke-linejoin="round"/>
+                      <path d="M5 12 L16 19 L27 12" stroke="#78350F" stroke-width="1.6" stroke-linejoin="round"/>
+                      <rect x="10" y="9" width="12" height="6" rx="1.5" fill="#FFFFFF" stroke="#78350F" stroke-width="1.4"/>
+                    </svg>
+                  </span>
                   <span>Transparent communication</span>
                 </div>
               </div>
               <div class="col">
                 <div class="why-pill-card">
-                  <span class="why-pill-icon"><i class="bi bi-lightbulb-fill"></i></span>
+                  <span class="why-pill-icon">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
+                      <path d="M10 7 H22 V14 C22 17.5 19.3 20 16 20 C12.7 20 10 17.5 10 14 Z" fill="#FACC15" stroke="#78350F" stroke-width="1.6" stroke-linejoin="round"/>
+                      <path d="M10 9 H6.5 C6.5 13 8 15 10 15 M22 9 H25.5 C25.5 13 24 15 22 15" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+                      <path d="M16 20 V25 M11.5 25 H20.5" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+                    </svg>
+                  </span>
                   <span>Creative backed by purpose</span>
                 </div>
               </div>
               <div class="col">
                 <div class="why-pill-card">
-                  <span class="why-pill-icon"><i class="bi bi-lightning-charge-fill"></i></span>
+                  <span class="why-pill-icon">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
+                      <path d="M16 5 L19.2 11.8 L26.5 12.8 L21.2 18 L22.5 25.2 L16 21.7 L9.5 25.2 L10.8 18 L5.5 12.8 L12.8 11.8 Z" fill="#FEF08A" stroke="#78350F" stroke-width="1.6" stroke-linejoin="round"/>
+                      <circle cx="16" cy="16" r="3" fill="#FACC15"/>
+                    </svg>
+                  </span>
                   <span>Fast-moving and adaptable teams</span>
                 </div>
               </div>
               <div class="col">
                 <div class="why-pill-card">
-                  <span class="why-pill-icon"><i class="bi bi-graph-up"></i></span>
+                  <span class="why-pill-icon">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
+                      <rect x="6" y="19" width="4" height="7" rx="1" fill="#FEF08A" stroke="#78350F" stroke-width="1.5"/>
+                      <rect x="13" y="15" width="4" height="11" rx="1" fill="#FDE047" stroke="#78350F" stroke-width="1.5"/>
+                      <rect x="20" y="11" width="4" height="15" rx="1" fill="#FACC15" stroke="#78350F" stroke-width="1.5"/>
+                      <path d="M7 14 L14 9 L19 11 L25 6" stroke="#78350F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                      <polyline points="21.5,6 25,6 25,9.5" stroke="#78350F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
                   <span>Marketing focused on business growth</span>
                 </div>
               </div>
               <div class="col">
                 <div class="why-pill-card">
-                  <span class="why-pill-icon"><i class="bi bi-sliders"></i></span>
+                  <span class="why-pill-icon">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
+                      <path d="M16 6 C11.5 6 8.5 9.2 8.5 13.2 C8.5 16 10.2 18 11.8 19.6 C12.4 20.2 12.8 21.2 12.8 22.2 H19.2 C19.2 21.2 19.6 20.2 20.2 19.6 C21.8 18 23.5 16 23.5 13.2 C23.5 9.2 20.5 6 16 6 Z" fill="#FEF08A" stroke="#78350F" stroke-width="1.6" stroke-linejoin="round"/>
+                      <path d="M13 25 H19 M14 27.5 H18" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+                      <circle cx="16" cy="13.2" r="2.6" fill="#FACC15" stroke="#78350F" stroke-width="1.3"/>
+                    </svg>
+                  </span>
                   <span>Solutions tailored to your goals</span>
                 </div>
               </div>
