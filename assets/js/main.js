@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
     '#about .about-mini-card',
     '#services .service-card',
     '#case-studies .case-card',
-    '#why-us .why-pill-card',
+    '#why-us .why-feature-card',
     '#process .process-step-card',
     '#testimonials .testimonial-card',
     '#insights .insight-card',

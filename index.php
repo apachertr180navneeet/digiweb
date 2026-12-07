@@ -273,94 +273,136 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 7. Why Choose Us Section -->
-    <section id="why-us" class="py-4 why-us-section">
-      <div class="container reveal">
+    <section id="why-us" class="py-5 why-us-section overflow-hidden">
+      <div class="why-dots-bg d-none d-lg-block" aria-hidden="true"></div>
+      <div class="container position-relative reveal" style="z-index: 2;">
         <div class="row align-items-center g-4">
           <div class="col-lg-4">
-            <span class="eyebrow">Why Choose Us</span>
-            <h2 class="fw-bold mb-3">Why Brands Partner <br class="d-none d-xl-inline">With <span class="text-dy-blue">Digiyog.</span></h2>
-            <p class="text-muted mb-0" style="max-width: 320px;">Because your brand deserves more than copy-paste marketing.</p>
+            <div class="why-eyebrow-pill mb-3">
+              <span class="why-eyebrow-star"><i class="bi bi-star-fill"></i></span>
+              <span>WHY CHOOSE US</span>
+            </div>
+            <h2 class="fw-bold mb-3" style="font-size: clamp(1.85rem, 2.8vw, 2.35rem); line-height: 1.15; color: #0B1B36;">
+              Why Brands Partner <br>With <span class="text-dy-blue">Digiyog</span><span class="text-dy-yellow">.</span>
+            </h2>
+            <p class="text-muted mb-4" style="max-width: 330px; font-size: 0.94rem;">
+              Because your brand deserves more than copy-paste marketing.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+              <button type="button" class="btn btn-pill btn-dy-blue fw-semibold px-4 py-2" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Full-Funnel Growth">
+                Grow Your Brand <i class="bi bi-arrow-right small"></i>
+              </button>
+              <a href="#process" class="why-watch-btn text-decoration-none">
+                <span class="why-play-circle"><i class="bi bi-play-fill"></i></span>
+                <span>Watch How It Works</span>
+              </a>
+            </div>
+
+            <div class="why-stats-strip pt-2">
+              <div class="why-stat-item">
+                <i class="bi bi-bar-chart-line-fill text-primary fs-5"></i>
+                <div>
+                  <div class="fw-bold text-dark lh-1" style="font-size: 0.92rem;">100+</div>
+                  <div class="text-muted" style="font-size: 0.68rem;">Brands Trust Us</div>
+                </div>
+              </div>
+              <div class="why-stat-divider"></div>
+              <div class="why-stat-item">
+                <i class="bi bi-trophy-fill text-warning fs-5"></i>
+                <div>
+                  <div class="fw-bold text-dark lh-1" style="font-size: 0.92rem;">5+ Years</div>
+                  <div class="text-muted" style="font-size: 0.68rem;">Of Excellence</div>
+                </div>
+              </div>
+              <div class="why-stat-divider"></div>
+              <div class="why-stat-item">
+                <i class="bi bi-patch-check-fill text-success fs-5"></i>
+                <div>
+                  <div class="fw-bold text-dark lh-1" style="font-size: 0.92rem;">100%</div>
+                  <div class="text-muted" style="font-size: 0.68rem;">Client Satisfaction</div>
+                </div>
+              </div>
+            </div>
           </div>
 
           <div class="col-lg-3 text-center">
             <div class="why-target-wrap mx-auto">
               <img src="assets/images/why-target.png?v=<?= filemtime(__DIR__ . '/assets/images/why-target.png') ?>" alt="Precision marketing target" class="img-fluid mx-auto d-block why-target-img">
+              <svg viewBox="0 0 280 120" class="why-target-orbit" aria-hidden="true">
+                <defs>
+                  <linearGradient id="orbitGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#FACC15" stop-opacity="0.15"/>
+                    <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.95"/>
+                    <stop offset="100%" stop-color="#FACC15" stop-opacity="0.2"/>
+                  </linearGradient>
+                </defs>
+                <ellipse cx="140" cy="60" rx="126" ry="34" transform="rotate(-14 140 60)" fill="none" stroke="url(#orbitGold)" stroke-width="2.5"/>
+              </svg>
             </div>
           </div>
 
           <div class="col-lg-5">
             <div class="row row-cols-1 row-cols-sm-2 g-3">
               <div class="col">
-                <div class="why-pill-card">
-                  <span class="why-pill-icon">
-                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
-                      <circle cx="16" cy="16" r="10" fill="#FEF08A" stroke="#78350F" stroke-width="1.6" stroke-dasharray="3 2"/>
-                      <circle cx="16" cy="16" r="4.5" fill="#FACC15" stroke="#78350F" stroke-width="1.6"/>
-                    </svg>
-                  </span>
-                  <span>Strategy before execution</span>
-                </div>
+                <a href="#footer" class="why-feature-card text-decoration-none" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Performance Marketing">
+                  <span class="why-feature-icon why-icon-yellow"><i class="bi bi-rocket-takeoff"></i></span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="why-feature-title">Strategy before execution</div>
+                    <div class="why-feature-sub">Plan smart, grow faster</div>
+                  </div>
+                  <span class="why-feature-arrow"><i class="bi bi-arrow-right"></i></span>
+                </a>
               </div>
               <div class="col">
-                <div class="why-pill-card">
-                  <span class="why-pill-icon">
-                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
-                      <path d="M5 12 L16 5 L27 12 V24 C27 25.1 26.1 26 25 26 H7 C5.9 26 5 25.1 5 24 Z" fill="#FEF08A" stroke="#78350F" stroke-width="1.6" stroke-linejoin="round"/>
-                      <path d="M5 12 L16 19 L27 12" stroke="#78350F" stroke-width="1.6" stroke-linejoin="round"/>
-                      <rect x="10" y="9" width="12" height="6" rx="1.5" fill="#FFFFFF" stroke="#78350F" stroke-width="1.4"/>
-                    </svg>
-                  </span>
-                  <span>Transparent communication</span>
-                </div>
+                <a href="#footer" class="why-feature-card text-decoration-none" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Full-Funnel Growth">
+                  <span class="why-feature-icon why-icon-mint"><i class="bi bi-envelope-open"></i></span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="why-feature-title">Transparent communication</div>
+                    <div class="why-feature-sub">Stay informed always</div>
+                  </div>
+                  <span class="why-feature-arrow"><i class="bi bi-arrow-right"></i></span>
+                </a>
               </div>
               <div class="col">
-                <div class="why-pill-card">
-                  <span class="why-pill-icon">
-                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
-                      <path d="M10 7 H22 V14 C22 17.5 19.3 20 16 20 C12.7 20 10 17.5 10 14 Z" fill="#FACC15" stroke="#78350F" stroke-width="1.6" stroke-linejoin="round"/>
-                      <path d="M10 9 H6.5 C6.5 13 8 15 10 15 M22 9 H25.5 C25.5 13 24 15 22 15" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
-                      <path d="M16 20 V25 M11.5 25 H20.5" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
-                    </svg>
-                  </span>
-                  <span>Creative backed by purpose</span>
-                </div>
+                <a href="#footer" class="why-feature-card text-decoration-none" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Graphics & Print Media">
+                  <span class="why-feature-icon why-icon-sky"><i class="bi bi-trophy"></i></span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="why-feature-title">Creative backed by purpose</div>
+                    <div class="why-feature-sub">Ideas that deliver</div>
+                  </div>
+                  <span class="why-feature-arrow"><i class="bi bi-arrow-right"></i></span>
+                </a>
               </div>
               <div class="col">
-                <div class="why-pill-card">
-                  <span class="why-pill-icon">
-                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
-                      <path d="M16 5 L19.2 11.8 L26.5 12.8 L21.2 18 L22.5 25.2 L16 21.7 L9.5 25.2 L10.8 18 L5.5 12.8 L12.8 11.8 Z" fill="#FEF08A" stroke="#78350F" stroke-width="1.6" stroke-linejoin="round"/>
-                      <circle cx="16" cy="16" r="3" fill="#FACC15"/>
-                    </svg>
-                  </span>
-                  <span>Fast-moving and adaptable teams</span>
-                </div>
+                <a href="#footer" class="why-feature-card text-decoration-none" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Social Media Management">
+                  <span class="why-feature-icon why-icon-purple"><i class="bi bi-star"></i></span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="why-feature-title">Fast-moving and adaptable teams</div>
+                    <div class="why-feature-sub">Agile. Focused. Ready.</div>
+                  </div>
+                  <span class="why-feature-arrow"><i class="bi bi-arrow-right"></i></span>
+                </a>
               </div>
               <div class="col">
-                <div class="why-pill-card">
-                  <span class="why-pill-icon">
-                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
-                      <rect x="6" y="19" width="4" height="7" rx="1" fill="#FEF08A" stroke="#78350F" stroke-width="1.5"/>
-                      <rect x="13" y="15" width="4" height="11" rx="1" fill="#FDE047" stroke="#78350F" stroke-width="1.5"/>
-                      <rect x="20" y="11" width="4" height="15" rx="1" fill="#FACC15" stroke="#78350F" stroke-width="1.5"/>
-                      <path d="M7 14 L14 9 L19 11 L25 6" stroke="#78350F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-                      <polyline points="21.5,6 25,6 25,9.5" stroke="#78350F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                  </span>
-                  <span>Marketing focused on business growth</span>
-                </div>
+                <a href="#footer" class="why-feature-card text-decoration-none" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="SEO Optimization">
+                  <span class="why-feature-icon why-icon-mint"><i class="bi bi-graph-up-arrow"></i></span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="why-feature-title">Marketing focused on business growth</div>
+                    <div class="why-feature-sub">Results that matter</div>
+                  </div>
+                  <span class="why-feature-arrow"><i class="bi bi-arrow-right"></i></span>
+                </a>
               </div>
               <div class="col">
-                <div class="why-pill-card">
-                  <span class="why-pill-icon">
-                    <svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
-                      <path d="M16 6 C11.5 6 8.5 9.2 8.5 13.2 C8.5 16 10.2 18 11.8 19.6 C12.4 20.2 12.8 21.2 12.8 22.2 H19.2 C19.2 21.2 19.6 20.2 20.2 19.6 C21.8 18 23.5 16 23.5 13.2 C23.5 9.2 20.5 6 16 6 Z" fill="#FEF08A" stroke="#78350F" stroke-width="1.6" stroke-linejoin="round"/>
-                      <path d="M13 25 H19 M14 27.5 H18" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
-                      <circle cx="16" cy="13.2" r="2.6" fill="#FACC15" stroke="#78350F" stroke-width="1.3"/>
-                    </svg>
-                  </span>
-                  <span>Solutions tailored to your goals</span>
-                </div>
+                <a href="#footer" class="why-feature-card text-decoration-none" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Web App Design & Development">
+                  <span class="why-feature-icon why-icon-peach"><i class="bi bi-lightbulb"></i></span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="why-feature-title">Solutions tailored to your goals</div>
+                    <div class="why-feature-sub">Your goals, our priority</div>
+                  </div>
+                  <span class="why-feature-arrow"><i class="bi bi-arrow-right"></i></span>
+                </a>
               </div>
             </div>
           </div>
