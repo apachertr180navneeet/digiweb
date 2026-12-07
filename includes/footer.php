@@ -1,7 +1,7 @@
   <!-- 11. Footer & Newsletter -->
   <footer id="footer" class="site-footer">
     <div class="container">
-      <div class="row g-4 pb-5">
+      <div class="row g-4 pb-4">
         <div class="col-lg-3">
           <div class="d-flex align-items-center gap-2 mb-3">
             <img src="assets/images/logo-digiyog-d.png" alt="Digiyog" width="38" height="38" class="flex-shrink-0">

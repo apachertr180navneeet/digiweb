@@ -220,7 +220,7 @@ header.sticky-top {
 /* Hero Section */
 .hero-section {
   background: radial-gradient(circle at 75% 48%, #DDE9FF 0%, #EEF4FF 44%, #FFFFFF 100%);
-  padding: 3.25rem 0 3rem;
+  padding: 2rem 0 1.85rem;
 }
 
 .hero-title {
@@ -569,13 +569,13 @@ header.sticky-top {
 }
 
 .process-stage {
-  padding-top: 2rem;
-  padding-bottom: 3.5rem;
+  padding-top: 1.5rem;
+  padding-bottom: 2.5rem;
 }
 
 @media (min-width: 992px) {
   .process-stage {
-    padding-top: 4.25rem;
+    padding-top: 3.5rem;
     padding-right: 7%;
   }
 }
@@ -790,7 +790,7 @@ header.sticky-top {
 .site-footer {
   background: linear-gradient(180deg, #091B38 0%, #050F20 100%);
   color: #CBD5E1;
-  padding-top: 4.5rem;
+  padding-top: 2.75rem;
   position: relative;
   border-top: 3px solid var(--dy-yellow);
 }

@@ -41,7 +41,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 3. Trusted By / Client Logo Strip -->
-    <section id="clients" class="py-4 bg-white border-top border-bottom">
+    <section id="clients" class="py-3 bg-white border-top border-bottom">
       <div class="container reveal">
         <div class="row align-items-center gy-3">
           <div class="col-lg-3 border-end-lg">
@@ -72,9 +72,9 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 4. About Us Section -->
-    <section id="about" class="py-5 my-lg-3">
+    <section id="about" class="py-4">
       <div class="container reveal">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-center g-4">
           <div class="col-lg-5">
             <img src="assets/images/about-team.png" alt="DigiYog Technosoft team collaborating — Strategy + Creativity + Technology = Growth" class="img-fluid w-100">
           </div>
@@ -119,7 +119,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 5. Our Services Section -->
-    <section id="services" class="py-5 bg-light">
+    <section id="services" class="py-4 bg-light">
       <div class="container reveal">
         <div class="row align-items-end mb-4 gy-3">
           <div class="col-lg-6">
@@ -207,8 +207,8 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 6. Featured Case Studies Section -->
-    <section id="case-studies" class="py-5 bg-dy-navy text-white">
-      <div class="container py-lg-2 reveal">
+    <section id="case-studies" class="py-4 bg-dy-navy text-white">
+      <div class="container reveal">
         <div class="row align-items-center g-4">
           <div class="col-lg-4">
             <span class="eyebrow eyebrow-light">Featured Case Studies</span>
@@ -273,8 +273,8 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 7. Why Choose Us Section -->
-    <section id="why-us" class="py-5 why-us-section">
-      <div class="container py-lg-3 reveal">
+    <section id="why-us" class="py-4 why-us-section">
+      <div class="container reveal">
         <div class="row align-items-center g-4">
           <div class="col-lg-4">
             <span class="eyebrow">Why Choose Us</span>
@@ -369,8 +369,8 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 8. Our Process Section -->
-    <section id="process" class="py-5 bg-dy-tint overflow-hidden">
-      <div class="container pb-lg-4 process-wrap reveal">
+    <section id="process" class="py-4 bg-dy-tint overflow-hidden">
+      <div class="container process-wrap reveal">
         <div class="mb-4 mb-lg-2">
           <span class="eyebrow">Our Process</span>
           <h2 class="fw-bold mb-1">From Idea To <span class="text-dy-blue">Impact.</span></h2>
@@ -501,7 +501,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 9. Testimonials Section -->
-    <section id="testimonials" class="py-5">
+    <section id="testimonials" class="py-4">
       <div class="container reveal">
         <div class="mb-4">
           <span class="eyebrow">Testimonials</span>
@@ -717,7 +717,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 10. Insights & Ideas Section -->
-    <section id="insights" class="py-5 bg-light">
+    <section id="insights" class="py-4 bg-light">
       <div class="container reveal">
         <div class="row align-items-start g-4">
           <div class="col-lg-4">
