@@ -481,21 +481,19 @@ h1, h2, h3, h4, h5, h6, .font-display {
 
 .process-stage {
   padding-top: 2rem;
-  padding-bottom: 3.25rem;
+  padding-bottom: 3.5rem;
 }
 
 @media (min-width: 992px) {
   .process-stage {
-    padding-right: 5%;
+    padding-top: 5.5rem;
+    padding-right: 7%;
   }
 }
 
 .process-wave-layer {
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 240px;
+  inset: 0;
   z-index: 1;
   pointer-events: none;
 }
@@ -503,9 +501,9 @@ h1, h2, h3, h4, h5, h6, .font-display {
 .process-rocket-svg {
   position: absolute;
   right: -10px;
-  top: -4px;
-  width: 46px;
-  height: 46px;
+  top: -8px;
+  width: 48px;
+  height: 48px;
   filter: drop-shadow(0 6px 12px rgba(15, 23, 42, 0.16));
 }
 

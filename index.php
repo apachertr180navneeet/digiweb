@@ -330,7 +330,7 @@ require_once __DIR__ . '/includes/header.php';
     <!-- 8. Our Process Section -->
     <section id="process" class="py-5 bg-dy-tint overflow-hidden">
       <div class="container pb-lg-4 process-wrap reveal">
-        <div class="mb-5 pb-lg-3">
+        <div class="mb-4 mb-lg-2">
           <span class="eyebrow">Our Process</span>
           <h2 class="fw-bold mb-1">From Idea To <span class="text-dy-blue">Impact.</span></h2>
           <p class="text-muted small mb-0">Simple. Transparent. Effective.</p>
@@ -339,17 +339,17 @@ require_once __DIR__ . '/includes/header.php';
         <div class="process-stage position-relative">
           <!-- Ascending Wave Connector + Rocket (Desktop) -->
           <div class="process-wave-layer d-none d-lg-block" aria-hidden="true">
-            <svg viewBox="0 0 1200 240" preserveAspectRatio="none" class="w-100 h-100 overflow-visible">
+            <svg viewBox="0 0 1200 344" preserveAspectRatio="none" class="w-100 h-100 overflow-visible">
               <defs>
                 <linearGradient id="processWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                   <stop offset="0%" stop-color="#93C5FD" stop-opacity="0"/>
                   <stop offset="10%" stop-color="#3B82F6" stop-opacity="1"/>
-                  <stop offset="80%" stop-color="#2563EB" stop-opacity="1"/>
-                  <stop offset="89%" stop-color="#FACC15" stop-opacity="1"/>
+                  <stop offset="78%" stop-color="#2563EB" stop-opacity="1"/>
+                  <stop offset="87%" stop-color="#FACC15" stop-opacity="1"/>
                   <stop offset="100%" stop-color="#F59E0B" stop-opacity="1"/>
                 </linearGradient>
               </defs>
-              <path d="M -30 198 C 40 198, 76 202, 114 202 C 180 202, 200 210, 238 208 C 280 205, 310 184, 342 184 C 395 184, 425 192, 468 189 C 510 186, 538 166, 570 166 C 625 166, 655 174, 698 171 C 740 168, 768 148, 798 148 C 855 148, 885 156, 926 153 C 968 150, 996 130, 1026 130 C 1090 130, 1138 138, 1166 122 C 1184 110, 1186 68, 1188 22"
+              <path d="M -30 296 C 40 296, 76 302, 112 302 C 175 302, 198 312, 234 309 C 275 306, 305 284, 335 284 C 388 284, 418 294, 460 291 C 502 288, 528 266, 558 266 C 612 266, 640 276, 682 273 C 724 270, 750 248, 781 248 C 835 248, 864 258, 906 255 C 948 252, 974 230, 1004 230 C 1072 230, 1132 242, 1164 218 C 1185 200, 1185 110, 1188 18"
                     fill="none" stroke="url(#processWaveGrad)" stroke-width="5.5" stroke-linecap="round"/>
             </svg>
             <!-- Colorful Rocket at Top Right -->
