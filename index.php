@@ -223,8 +223,8 @@ require_once __DIR__ . '/includes/header.php';
             </button>
           </div>
 
-          <div class="col-lg-8">
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+          <div class="col-lg-8 position-relative">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 pe-lg-3">
               <div class="col">
                 <div class="case-card">
                   <div class="d-flex flex-column justify-content-between">
@@ -264,6 +264,9 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
               </div>
             </div>
+            <button type="button" class="case-next-btn d-none d-lg-grid" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Full-Funnel Growth" aria-label="Explore more case studies">
+              <i class="bi bi-chevron-right"></i>
+            </button>
           </div>
         </div>
       </div>
@@ -276,11 +279,7 @@ require_once __DIR__ . '/includes/header.php';
           <div class="col-lg-4">
             <span class="eyebrow">Why Choose Us</span>
             <h2 class="fw-bold mb-3">Why Brands Partner <br class="d-none d-xl-inline">With <span class="text-dy-blue">Digiyog.</span></h2>
-            <p class="text-muted mb-4" style="max-width: 320px;">Because your brand deserves more than copy-paste marketing.</p>
-            <div class="d-inline-flex align-items-center gap-3 px-3 py-2 rounded-pill bg-white border shadow-sm">
-              <span class="badge rounded-pill text-bg-warning fw-bold px-2 py-1">98%</span>
-              <span class="small fw-semibold text-dark">Client Retention &amp; Measurable ROI</span>
-            </div>
+            <p class="text-muted mb-0" style="max-width: 320px;">Because your brand deserves more than copy-paste marketing.</p>
           </div>
 
           <div class="col-lg-3 text-center">
