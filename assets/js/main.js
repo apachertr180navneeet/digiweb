@@ -124,24 +124,44 @@ document.addEventListener('DOMContentLoaded', () => {
     sections.forEach((sec) => spyObserver.observe(sec));
   }
 
-  // Testimonial slide switcher
+  // Testimonial slide switcher (dots + prev/next buttons)
   const testimonialSlides = document.querySelectorAll('.testimonial-slide[data-slide-panel]');
+  const testimonialPrev = document.getElementById('testimonialPrev');
+  const testimonialNext = document.getElementById('testimonialNext');
+  let currentSlide = 0;
+
+  const goToTestimonialSlide = (index) => {
+    if (!testimonialSlides.length) return;
+    currentSlide = (index + testimonialSlides.length) % testimonialSlides.length;
+    const targetIndex = String(currentSlide);
+
+    dotItems.forEach((d) => {
+      d.classList.toggle('active', d.getAttribute('data-slide') === targetIndex);
+    });
+
+    testimonialSlides.forEach((panel) => {
+      const isMatch = panel.getAttribute('data-slide-panel') === targetIndex;
+      panel.classList.toggle('d-none', !isMatch);
+      panel.classList.toggle('is-active', isMatch);
+      if (isMatch) {
+        panel.querySelectorAll('.reveal-item').forEach((item) => item.classList.add('is-visible'));
+      }
+    });
+  };
+
   dotItems.forEach((dot) => {
     dot.addEventListener('click', () => {
-      const targetIndex = dot.getAttribute('data-slide');
-      dotItems.forEach((d) => d.classList.remove('active'));
-      dot.classList.add('active');
-
-      testimonialSlides.forEach((panel) => {
-        const isMatch = panel.getAttribute('data-slide-panel') === targetIndex;
-        panel.classList.toggle('d-none', !isMatch);
-        panel.classList.toggle('is-active', isMatch);
-        if (isMatch) {
-          panel.querySelectorAll('.reveal-item').forEach((item) => item.classList.add('is-visible'));
-        }
-      });
+      const idx = parseInt(dot.getAttribute('data-slide') || '0', 10);
+      goToTestimonialSlide(idx);
     });
   });
+
+  if (testimonialPrev) {
+    testimonialPrev.addEventListener('click', () => goToTestimonialSlide(currentSlide - 1));
+  }
+  if (testimonialNext) {
+    testimonialNext.addEventListener('click', () => goToTestimonialSlide(currentSlide + 1));
+  }
 
   // Proposal modal service pre-selection & form submission
   const proposalModal = document.getElementById('proposalModal');

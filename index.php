@@ -543,29 +543,57 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 9. Testimonials Section -->
-    <section id="testimonials" class="py-4">
-      <div class="container reveal">
-        <div class="mb-4">
-          <span class="eyebrow">Testimonials</span>
-          <h2 class="fw-bold mb-0">Don't Just Take Our Word For It.</h2>
+    <section id="testimonials" class="py-4 testimonials-section overflow-hidden">
+      <div class="testimonial-dots-bg d-none d-lg-block" aria-hidden="true"></div>
+      <div class="container position-relative reveal" style="z-index: 2;">
+        <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-4">
+          <div>
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <div class="why-eyebrow-pill">
+                <span class="why-eyebrow-star"><i class="bi bi-star-fill"></i></span>
+                <span>Testimonials</span>
+              </div>
+              <span class="testimonial-eyebrow-line d-none d-sm-inline-block"></span>
+            </div>
+            <h2 class="fw-bold mb-0" style="font-size: clamp(1.75rem, 2.6vw, 2.2rem); color: #0B1B36;">
+              Don't Just Take Our
+              <span class="text-dy-blue position-relative d-inline-block">
+                Word
+                <svg viewBox="0 0 110 14" class="word-underline-svg" aria-hidden="true">
+                  <path d="M2 10 Q55 2 108 7" fill="none" stroke="#FACC15" stroke-width="4" stroke-linecap="round"/>
+                </svg>
+              </span>
+              For It.
+            </h2>
+          </div>
+
+          <div class="d-flex align-items-center gap-2">
+            <button type="button" class="testimonial-nav-btn testimonial-prev" id="testimonialPrev" aria-label="Previous testimonials">
+              <i class="bi bi-arrow-left"></i>
+            </button>
+            <button type="button" class="testimonial-nav-btn testimonial-next" id="testimonialNext" aria-label="Next testimonials">
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
         </div>
 
         <div class="testimonial-slides">
           <!-- Slide 0 -->
           <div class="row row-cols-1 row-cols-md-3 g-4 testimonial-slide is-active" data-slide-panel="0">
             <div class="col">
-              <div class="testimonial-card d-flex flex-column justify-content-between">
+              <div class="testimonial-card testimonial-accent-blue d-flex flex-column justify-content-between">
+                <span class="testimonial-watermark" aria-hidden="true"><i class="bi bi-quote"></i></span>
                 <div>
                   <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                  <p class="fw-semibold text-dark mb-4">
+                  <p class="text-dark mb-4" style="font-size: 0.92rem; line-height: 1.55;">
                     "Digiyog helped us rethink our entire digital presence."
                   </p>
                 </div>
                 <div class="d-flex align-items-center gap-3">
-                  <img src="assets/images/avatar-neha.png" alt="Neha Sharma" class="avatar-circle object-fit-cover">
+                  <img src="assets/images/avatar-neha.png" alt="Neha Sharma" class="avatar-circle avatar-ring-blue object-fit-cover">
                   <div>
-                    <div class="fw-bold small">Neha Sharma</div>
-                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Marketing Head, NIF Global</div>
+                    <div class="fw-bold small text-dark">Neha Sharma</div>
+                    <div class="text-muted mb-1" style="font-size: 0.74rem;">Marketing Head, NIF Global</div>
                     <div class="text-warning small">
                       <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
@@ -575,18 +603,19 @@ require_once __DIR__ . '/includes/header.php';
             </div>
 
             <div class="col">
-              <div class="testimonial-card d-flex flex-column justify-content-between">
+              <div class="testimonial-card testimonial-accent-mint d-flex flex-column justify-content-between">
+                <span class="testimonial-watermark" aria-hidden="true"><i class="bi bi-quote"></i></span>
                 <div>
                   <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                  <p class="fw-semibold text-dark mb-4">
+                  <p class="text-dark mb-4" style="font-size: 0.92rem; line-height: 1.55;">
                     "The team combines creativity with performance better than any agency we've worked with."
                   </p>
                 </div>
                 <div class="d-flex align-items-center gap-3">
-                  <img src="assets/images/avatar-rohit.png" alt="Rohit Mehta" class="avatar-circle object-fit-cover">
+                  <img src="assets/images/avatar-rohit.png" alt="Rohit Mehta" class="avatar-circle avatar-ring-mint object-fit-cover">
                   <div>
-                    <div class="fw-bold small">Rohit Mehta</div>
-                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Founder, Advaita School</div>
+                    <div class="fw-bold small text-dark">Rohit Mehta</div>
+                    <div class="text-muted mb-1" style="font-size: 0.74rem;">Founder, Advaita School</div>
                     <div class="text-warning small">
                       <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
@@ -596,18 +625,19 @@ require_once __DIR__ . '/includes/header.php';
             </div>
 
             <div class="col">
-              <div class="testimonial-card d-flex flex-column justify-content-between">
+              <div class="testimonial-card testimonial-accent-yellow d-flex flex-column justify-content-between">
+                <span class="testimonial-watermark" aria-hidden="true"><i class="bi bi-quote"></i></span>
                 <div>
                   <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                  <p class="fw-semibold text-dark mb-4">
+                  <p class="text-dark mb-4" style="font-size: 0.92rem; line-height: 1.55;">
                     "Their ideas don't just look good—they deliver results."
                   </p>
                 </div>
                 <div class="d-flex align-items-center gap-3">
-                  <img src="assets/images/avatar-priya.png" alt="Dr. Priya Singh" class="avatar-circle object-fit-cover">
+                  <img src="assets/images/avatar-priya.png" alt="Dr. Priya Singh" class="avatar-circle avatar-ring-yellow object-fit-cover">
                   <div>
-                    <div class="fw-bold small">Dr. Priya Singh</div>
-                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Founder, Dr. Annu Aesthetics</div>
+                    <div class="fw-bold small text-dark">Dr. Priya Singh</div>
+                    <div class="text-muted mb-1" style="font-size: 0.74rem;">Founder, Dr. Annu Aesthetics</div>
                     <div class="text-warning small">
                       <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
@@ -620,18 +650,19 @@ require_once __DIR__ . '/includes/header.php';
           <!-- Slide 1 -->
           <div class="row row-cols-1 row-cols-md-3 g-4 testimonial-slide d-none" data-slide-panel="1">
             <div class="col">
-              <div class="testimonial-card d-flex flex-column justify-content-between">
+              <div class="testimonial-card testimonial-accent-blue d-flex flex-column justify-content-between">
+                <span class="testimonial-watermark" aria-hidden="true"><i class="bi bi-quote"></i></span>
                 <div>
                   <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                  <p class="fw-semibold text-dark mb-4">
+                  <p class="text-dark mb-4" style="font-size: 0.92rem; line-height: 1.55;">
                     "Our cost per lead dropped by 60% within the first two months of working with Digiyog."
                   </p>
                 </div>
                 <div class="d-flex align-items-center gap-3">
-                  <span class="avatar-initials bg-success bg-opacity-10 text-success">VK</span>
+                  <span class="avatar-initials avatar-ring-blue bg-primary bg-opacity-10 text-primary">VK</span>
                   <div>
-                    <div class="fw-bold small">Vandana Kapoor</div>
-                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Founder, Nutrihut</div>
+                    <div class="fw-bold small text-dark">Vandana Kapoor</div>
+                    <div class="text-muted mb-1" style="font-size: 0.74rem;">Founder, Nutrihut</div>
                     <div class="text-warning small">
                       <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
@@ -641,18 +672,19 @@ require_once __DIR__ . '/includes/header.php';
             </div>
 
             <div class="col">
-              <div class="testimonial-card d-flex flex-column justify-content-between">
+              <div class="testimonial-card testimonial-accent-mint d-flex flex-column justify-content-between">
+                <span class="testimonial-watermark" aria-hidden="true"><i class="bi bi-quote"></i></span>
                 <div>
                   <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                  <p class="fw-semibold text-dark mb-4">
+                  <p class="text-dark mb-4" style="font-size: 0.92rem; line-height: 1.55;">
                     "From brand storytelling to high-converting campaigns, they delivered on every metric."
                   </p>
                 </div>
                 <div class="d-flex align-items-center gap-3">
-                  <span class="avatar-initials bg-primary bg-opacity-10 text-primary">AM</span>
+                  <span class="avatar-initials avatar-ring-mint bg-success bg-opacity-10 text-success">AM</span>
                   <div>
-                    <div class="fw-bold small">Arjun Malhotra</div>
-                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Director, WWOOD by Alakha</div>
+                    <div class="fw-bold small text-dark">Arjun Malhotra</div>
+                    <div class="text-muted mb-1" style="font-size: 0.74rem;">Director, WWOOD by Alakha</div>
                     <div class="text-warning small">
                       <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
@@ -662,18 +694,19 @@ require_once __DIR__ . '/includes/header.php';
             </div>
 
             <div class="col">
-              <div class="testimonial-card d-flex flex-column justify-content-between">
+              <div class="testimonial-card testimonial-accent-yellow d-flex flex-column justify-content-between">
+                <span class="testimonial-watermark" aria-hidden="true"><i class="bi bi-quote"></i></span>
                 <div>
                   <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                  <p class="fw-semibold text-dark mb-4">
+                  <p class="text-dark mb-4" style="font-size: 0.92rem; line-height: 1.55;">
                     "We saw 150+ admissions in a single season thanks to their targeted digital funnel."
                   </p>
                 </div>
                 <div class="d-flex align-items-center gap-3">
-                  <span class="avatar-initials bg-warning bg-opacity-25 text-warning-emphasis">MN</span>
+                  <span class="avatar-initials avatar-ring-yellow bg-warning bg-opacity-25 text-warning-emphasis">MN</span>
                   <div>
-                    <div class="fw-bold small">Meera Nair</div>
-                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Admissions Lead, Shri Ram School</div>
+                    <div class="fw-bold small text-dark">Meera Nair</div>
+                    <div class="text-muted mb-1" style="font-size: 0.74rem;">Admissions Lead, Shri Ram School</div>
                     <div class="text-warning small">
                       <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
@@ -686,18 +719,19 @@ require_once __DIR__ . '/includes/header.php';
           <!-- Slide 2 -->
           <div class="row row-cols-1 row-cols-md-3 g-4 testimonial-slide d-none" data-slide-panel="2">
             <div class="col">
-              <div class="testimonial-card d-flex flex-column justify-content-between">
+              <div class="testimonial-card testimonial-accent-blue d-flex flex-column justify-content-between">
+                <span class="testimonial-watermark" aria-hidden="true"><i class="bi bi-quote"></i></span>
                 <div>
                   <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                  <p class="fw-semibold text-dark mb-4">
+                  <p class="text-dark mb-4" style="font-size: 0.92rem; line-height: 1.55;">
                     "Their web and SEO team rebuilt our site for speed and doubled our organic traffic."
                   </p>
                 </div>
                 <div class="d-flex align-items-center gap-3">
-                  <span class="avatar-initials bg-info bg-opacity-10 text-info-emphasis">KV</span>
+                  <span class="avatar-initials avatar-ring-blue bg-primary bg-opacity-10 text-primary">KV</span>
                   <div>
-                    <div class="fw-bold small">Karan Verma</div>
-                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Co-Founder, UrbanCraft Living</div>
+                    <div class="fw-bold small text-dark">Karan Verma</div>
+                    <div class="text-muted mb-1" style="font-size: 0.74rem;">Co-Founder, UrbanCraft Living</div>
                     <div class="text-warning small">
                       <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
@@ -707,18 +741,19 @@ require_once __DIR__ . '/includes/header.php';
             </div>
 
             <div class="col">
-              <div class="testimonial-card d-flex flex-column justify-content-between">
+              <div class="testimonial-card testimonial-accent-mint d-flex flex-column justify-content-between">
+                <span class="testimonial-watermark" aria-hidden="true"><i class="bi bi-quote"></i></span>
                 <div>
                   <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                  <p class="fw-semibold text-dark mb-4">
+                  <p class="text-dark mb-4" style="font-size: 0.92rem; line-height: 1.55;">
                     "Fast communication, clear reporting, and creative that actually converts."
                   </p>
                 </div>
                 <div class="d-flex align-items-center gap-3">
-                  <span class="avatar-initials bg-danger bg-opacity-10 text-danger">AJ</span>
+                  <span class="avatar-initials avatar-ring-mint bg-success bg-opacity-10 text-success">AJ</span>
                   <div>
-                    <div class="fw-bold small">Ananya Joshi</div>
-                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Brand Manager, Aura Wellness</div>
+                    <div class="fw-bold small text-dark">Ananya Joshi</div>
+                    <div class="text-muted mb-1" style="font-size: 0.74rem;">Brand Manager, Aura Wellness</div>
                     <div class="text-warning small">
                       <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
@@ -728,18 +763,19 @@ require_once __DIR__ . '/includes/header.php';
             </div>
 
             <div class="col">
-              <div class="testimonial-card d-flex flex-column justify-content-between">
+              <div class="testimonial-card testimonial-accent-yellow d-flex flex-column justify-content-between">
+                <span class="testimonial-watermark" aria-hidden="true"><i class="bi bi-quote"></i></span>
                 <div>
                   <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                  <p class="fw-semibold text-dark mb-4">
+                  <p class="text-dark mb-4" style="font-size: 0.92rem; line-height: 1.55;">
                     "A rare agency that treats your growth targets like their own."
                   </p>
                 </div>
                 <div class="d-flex align-items-center gap-3">
-                  <span class="avatar-initials bg-secondary bg-opacity-10 text-dark">SR</span>
+                  <span class="avatar-initials avatar-ring-yellow bg-warning bg-opacity-25 text-warning-emphasis">SR</span>
                   <div>
-                    <div class="fw-bold small">Siddharth Rao</div>
-                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">CEO, FinBridge Advisors</div>
+                    <div class="fw-bold small text-dark">Siddharth Rao</div>
+                    <div class="text-muted mb-1" style="font-size: 0.74rem;">CEO, FinBridge Advisors</div>
                     <div class="text-warning small">
                       <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
