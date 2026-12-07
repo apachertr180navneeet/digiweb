@@ -124,13 +124,65 @@ document.addEventListener('DOMContentLoaded', () => {
     sections.forEach((sec) => spyObserver.observe(sec));
   }
 
-  // Testimonial dot toggle
+  // Testimonial slide switcher
+  const testimonialSlides = document.querySelectorAll('.testimonial-slide[data-slide-panel]');
   dotItems.forEach((dot) => {
     dot.addEventListener('click', () => {
+      const targetIndex = dot.getAttribute('data-slide');
       dotItems.forEach((d) => d.classList.remove('active'));
       dot.classList.add('active');
+
+      testimonialSlides.forEach((panel) => {
+        const isMatch = panel.getAttribute('data-slide-panel') === targetIndex;
+        panel.classList.toggle('d-none', !isMatch);
+        panel.classList.toggle('is-active', isMatch);
+        if (isMatch) {
+          panel.querySelectorAll('.reveal-item').forEach((item) => item.classList.add('is-visible'));
+        }
+      });
     });
   });
+
+  // Proposal modal service pre-selection & form submission
+  const proposalModal = document.getElementById('proposalModal');
+  const proposalService = document.getElementById('proposalService');
+  const proposalForm = document.getElementById('proposalForm');
+  const proposalFeedback = document.getElementById('proposalFeedback');
+
+  if (proposalModal && proposalService) {
+    proposalModal.addEventListener('show.bs.modal', (event) => {
+      const trigger = event.relatedTarget;
+      const service = trigger ? trigger.getAttribute('data-service') : '';
+      if (service) {
+        const hasOption = Array.from(proposalService.options).some((opt) => opt.value === service);
+        if (hasOption) proposalService.value = service;
+      }
+      if (proposalFeedback) {
+        proposalFeedback.classList.add('d-none');
+      }
+    });
+  }
+
+  if (proposalForm && proposalFeedback) {
+    proposalForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const name = document.getElementById('proposalName').value.trim();
+      const email = document.getElementById('proposalEmail').value.trim();
+      const phone = document.getElementById('proposalPhone').value.trim();
+      const isEmailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+      proposalFeedback.classList.remove('d-none', 'text-danger', 'text-success');
+      if (!name || !isEmailValid || !phone) {
+        proposalFeedback.textContent = 'Please fill in your name, a valid email, and your phone number.';
+        proposalFeedback.classList.add('text-danger');
+        return;
+      }
+
+      proposalFeedback.textContent = 'Thank you! Our growth team will reach out within 24 hours.';
+      proposalFeedback.classList.add('text-success');
+      proposalForm.reset();
+    });
+  }
 
   // Newsletter validation feedback
   if (newsletterForm && newsletterEmail && newsletterFeedback) {

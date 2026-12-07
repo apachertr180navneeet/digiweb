@@ -63,10 +63,10 @@
           <h4 class="h6 fw-bold text-white mb-2">Let's Grow Together</h4>
           <p class="small text-white-50 mb-3">Have a project in mind? Let's discuss how we can help your business grow.</p>
           <div class="d-flex flex-wrap gap-2 mb-3">
-            <a href="#" class="btn btn-pill btn-dy-yellow py-2 px-3 small">
+            <button type="button" class="btn btn-pill btn-dy-yellow py-2 px-3 small" data-bs-toggle="modal" data-bs-target="#proposalModal">
               Request a Proposal <i class="bi bi-chevron-right small"></i>
-            </a>
-            <a href="#" class="btn btn-pill btn-outline-light py-2 px-3 small">
+            </button>
+            <a href="https://wa.me/918860183175" target="_blank" rel="noopener noreferrer" class="btn btn-pill btn-outline-light py-2 px-3 small">
               <i class="bi bi-chat-dots"></i> Chat with us
             </a>
           </div>
@@ -110,6 +110,59 @@
       </div>
     </div>
   </footer>
+
+  <!-- Proposal / Growth Modal -->
+  <div class="modal fade" id="proposalModal" tabindex="-1" aria-labelledby="proposalModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4 shadow-lg overflow-hidden">
+        <div class="modal-header bg-dy-navy text-white border-0 px-4 py-3">
+          <div>
+            <h5 class="modal-title fw-bold mb-0" id="proposalModalLabel">Let's Talk Growth</h5>
+            <small class="text-white-50">Tell us about your brand and goals—we'll craft a custom roadmap.</small>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <form id="proposalForm" novalidate>
+            <div class="mb-3">
+              <label for="proposalName" class="form-label small fw-semibold">Full Name</label>
+              <input type="text" id="proposalName" class="form-control rounded-3" placeholder="e.g. Rohan Sharma" required>
+            </div>
+            <div class="row g-3 mb-3">
+              <div class="col-sm-6">
+                <label for="proposalEmail" class="form-label small fw-semibold">Work Email</label>
+                <input type="email" id="proposalEmail" class="form-control rounded-3" placeholder="you@company.com" required>
+              </div>
+              <div class="col-sm-6">
+                <label for="proposalPhone" class="form-label small fw-semibold">Phone Number</label>
+                <input type="tel" id="proposalPhone" class="form-control rounded-3" placeholder="+91 98765 43210" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="proposalService" class="form-label small fw-semibold">Service Interested In</label>
+              <select id="proposalService" class="form-select rounded-3">
+                <option value="Full-Funnel Growth">Full-Funnel Growth</option>
+                <option value="Performance Marketing">Performance Marketing</option>
+                <option value="SEO Optimization">SEO Optimization</option>
+                <option value="Web App Design & Development">Web App Design &amp; Development</option>
+                <option value="Video Production">Video Production</option>
+                <option value="Social Media Management">Social Media Management</option>
+                <option value="Graphics & Print Media">Graphics &amp; Print Media</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="proposalMessage" class="form-label small fw-semibold">Project Brief</label>
+              <textarea id="proposalMessage" class="form-control rounded-3" rows="3" placeholder="Briefly describe your goals, timeline, or challenges..."></textarea>
+            </div>
+            <div id="proposalFeedback" class="small mb-3 d-none"></div>
+            <button type="submit" class="btn btn-pill btn-dy-yellow w-100 justify-content-center fw-bold">
+              Send Proposal Request <i class="bi bi-arrow-up-right small"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/main.js"></script>

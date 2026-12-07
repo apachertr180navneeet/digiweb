@@ -24,7 +24,7 @@ $pageTitle = $pageTitle ?? 'Digiyog Technosoft — Digital Marketing & Technolog
           <img src="assets/images/logo-digiyog-d.png" alt="Digiyog" width="38" height="38" class="flex-shrink-0">
           <span class="lh-1">
             <span class="d-block fw-bold font-display" style="font-size: 1.15rem; color: #0B1B36; letter-spacing: 0.01em;">DIGIYOG<sup style="font-size: 0.55rem; font-weight: 600;">&reg;</sup></span>
-            <span class="d-block text-dark" style="font-size: 0.65rem; letter-spacing: 0.01em;">The Digital Partner</span>
+            <span class="d-block fw-semibold text-dark" style="font-size: 0.58rem; letter-spacing: 0.14em;">TECHNOSOFT</span>
           </span>
           <span class="d-none d-xl-inline-block border-start border-secondary-subtle ps-3 ms-2 text-dark" style="font-size: 0.78rem; line-height: 1.25;">
             Digital Marketing &amp;<br>Technology Agency
@@ -59,9 +59,9 @@ $pageTitle = $pageTitle ?? 'Digiyog Technosoft — Digital Marketing & Technolog
             <a href="tel:+918860183175" class="text-decoration-none fw-bold d-flex align-items-center gap-2 text-nowrap" style="font-size: 0.9rem; color: #0B1B36;">
               <i class="bi bi-telephone text-muted"></i> +91 88601 83175
             </a>
-            <a href="index.php#footer" class="btn btn-pill btn-dy-yellow btn-nav-cta fw-bold">
+            <button type="button" class="btn btn-pill btn-dy-yellow btn-nav-cta fw-bold" data-bs-toggle="modal" data-bs-target="#proposalModal">
               Let's Talk Growth <i class="bi bi-arrow-up-right" style="font-size: 0.78rem;"></i>
-            </a>
+            </button>
           </div>
         </div>
       </div>

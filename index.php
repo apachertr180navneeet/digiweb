@@ -24,9 +24,9 @@ require_once __DIR__ . '/includes/header.php';
               No fluff. No vanity metrics. Just work that works.
             </p>
             <div class="d-flex flex-wrap gap-3">
-              <a href="#footer" class="btn btn-pill btn-dy-yellow fw-bold">
+              <button type="button" class="btn btn-pill btn-dy-yellow fw-bold" data-bs-toggle="modal" data-bs-target="#proposalModal">
                 Let's Talk Growth <i class="bi bi-arrow-up-right" style="font-size: 0.8rem;"></i>
-              </a>
+              </button>
               <a href="#case-studies" class="btn btn-pill btn-hero-outline fw-bold">
                 <i class="bi bi-play-circle"></i> View Our Work
               </a>
@@ -144,7 +144,7 @@ require_once __DIR__ . '/includes/header.php';
                 <h3 class="h6 fw-bold mb-2">Performance Marketing</h3>
                 <p class="text-muted small mb-3">Data-backed campaigns that generate qualified leads.</p>
               </div>
-              <a href="#footer" class="card-arrow-btn" aria-label="Learn more about Performance Marketing"><i class="bi bi-chevron-right small"></i></a>
+              <a href="#footer" class="card-arrow-btn" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Performance Marketing" aria-label="Learn more about Performance Marketing"><i class="bi bi-chevron-right small"></i></a>
             </div>
           </div>
 
@@ -155,7 +155,7 @@ require_once __DIR__ . '/includes/header.php';
                 <h3 class="h6 fw-bold mb-2">SEO (Search Engine Optimization)</h3>
                 <p class="text-muted small mb-3">Improve rankings, increase visibility, and drive organic growth.</p>
               </div>
-              <a href="#footer" class="card-arrow-btn" aria-label="Learn more about SEO"><i class="bi bi-chevron-right small"></i></a>
+              <a href="#footer" class="card-arrow-btn" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="SEO Optimization" aria-label="Learn more about SEO"><i class="bi bi-chevron-right small"></i></a>
             </div>
           </div>
 
@@ -166,7 +166,7 @@ require_once __DIR__ . '/includes/header.php';
                 <h3 class="h6 fw-bold mb-2">Web App Design &amp; Development</h3>
                 <p class="text-muted small mb-3">Fast, scalable, and user-friendly digital experiences.</p>
               </div>
-              <a href="#footer" class="card-arrow-btn" aria-label="Learn more about Web Development"><i class="bi bi-chevron-right small"></i></a>
+              <a href="#footer" class="card-arrow-btn" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Web App Design & Development" aria-label="Learn more about Web Development"><i class="bi bi-chevron-right small"></i></a>
             </div>
           </div>
 
@@ -177,7 +177,7 @@ require_once __DIR__ . '/includes/header.php';
                 <h3 class="h6 fw-bold mb-2">Video Production</h3>
                 <p class="text-muted small mb-3">Story-driven videos that engage viewers and convert.</p>
               </div>
-              <a href="#footer" class="card-arrow-btn" aria-label="Learn more about Video Production"><i class="bi bi-chevron-right small"></i></a>
+              <a href="#footer" class="card-arrow-btn" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Video Production" aria-label="Learn more about Video Production"><i class="bi bi-chevron-right small"></i></a>
             </div>
           </div>
 
@@ -188,7 +188,7 @@ require_once __DIR__ . '/includes/header.php';
                 <h3 class="h6 fw-bold mb-2">Social Media Management</h3>
                 <p class="text-muted small mb-3">Content, campaigns, and communities that keep your brand relevant.</p>
               </div>
-              <a href="#footer" class="card-arrow-btn" aria-label="Learn more about Social Media Management"><i class="bi bi-chevron-right small"></i></a>
+              <a href="#footer" class="card-arrow-btn" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Social Media Management" aria-label="Learn more about Social Media Management"><i class="bi bi-chevron-right small"></i></a>
             </div>
           </div>
 
@@ -199,7 +199,7 @@ require_once __DIR__ . '/includes/header.php';
                 <h3 class="h6 fw-bold mb-2">Graphics &amp; Print Media</h3>
                 <p class="text-muted small mb-3">High-impact visuals for digital and print platforms.</p>
               </div>
-              <a href="#footer" class="card-arrow-btn" aria-label="Learn more about Graphics and Print Media"><i class="bi bi-chevron-right small"></i></a>
+              <a href="#footer" class="card-arrow-btn" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Graphics & Print Media" aria-label="Learn more about Graphics and Print Media"><i class="bi bi-chevron-right small"></i></a>
             </div>
           </div>
         </div>
@@ -218,9 +218,9 @@ require_once __DIR__ . '/includes/header.php';
             <p class="text-light opacity-75 small mb-4">
               Every project has a goal. More leads. More traffic. More engagement. More growth. Here's how we've helped brands turn creative ideas into measurable success.
             </p>
-            <a href="#footer" class="btn btn-pill btn-dy-yellow">
+            <button type="button" class="btn btn-pill btn-dy-yellow" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Full-Funnel Growth">
               View Case Studies <i class="bi bi-chevron-right small"></i>
-            </a>
+            </button>
           </div>
 
           <div class="col-lg-8">
@@ -280,19 +280,7 @@ require_once __DIR__ . '/includes/header.php';
           </div>
 
           <div class="col-lg-3 text-center">
-            <!-- 3D Bullseye Target SVG -->
-            <svg viewBox="0 0 220 220" class="w-75 h-auto mx-auto d-block" role="img" aria-label="Precision marketing target">
-              <ellipse cx="110" cy="194" rx="70" ry="13" fill="#E2E8F0"/>
-              <ellipse cx="110" cy="188" rx="64" ry="10" fill="#F8FAFC"/>
-              <circle cx="105" cy="105" r="76" fill="#1D4ED8"/>
-              <circle cx="105" cy="105" r="56" fill="#FFFFFF"/>
-              <circle cx="105" cy="105" r="36" fill="#2563EB"/>
-              <circle cx="105" cy="105" r="16" fill="#FFFFFF"/>
-              <circle cx="105" cy="105" r="7" fill="#1D4ED8"/>
-              <line x1="175" y1="35" x2="108" y2="102" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
-              <polygon points="103,107 118,104 106,92" fill="#B45309"/>
-              <polygon points="175,35 192,26 184,42" fill="#FACC15"/>
-            </svg>
+            <img src="assets/images/why-target.png" alt="Precision marketing target" class="img-fluid w-75 mx-auto d-block rounded-4">
           </div>
 
           <div class="col-lg-5">
@@ -425,64 +413,199 @@ require_once __DIR__ . '/includes/header.php';
           <h2 class="fw-bold mb-0">Don't Just Take Our Word For It.</h2>
         </div>
 
-        <div class="row row-cols-1 row-cols-md-3 g-4">
-          <div class="col">
-            <div class="testimonial-card d-flex flex-column justify-content-between">
-              <div>
-                <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                <p class="fw-semibold text-dark mb-4">
-                  "Digiyog helped us rethink our entire digital presence."
-                </p>
-              </div>
-              <div class="d-flex align-items-center gap-3">
-                <img src="assets/images/avatar-neha.png" alt="Neha Sharma" class="avatar-circle object-fit-cover">
+        <div class="testimonial-slides">
+          <!-- Slide 0 -->
+          <div class="row row-cols-1 row-cols-md-3 g-4 testimonial-slide is-active" data-slide-panel="0">
+            <div class="col">
+              <div class="testimonial-card d-flex flex-column justify-content-between">
                 <div>
-                  <div class="fw-bold small">Neha Sharma</div>
-                  <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Marketing Head, NIF Global</div>
-                  <div class="text-warning small">
-                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <div class="quote-badge"><i class="bi bi-quote"></i></div>
+                  <p class="fw-semibold text-dark mb-4">
+                    "Digiyog helped us rethink our entire digital presence."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <img src="assets/images/avatar-neha.png" alt="Neha Sharma" class="avatar-circle object-fit-cover">
+                  <div>
+                    <div class="fw-bold small">Neha Sharma</div>
+                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Marketing Head, NIF Global</div>
+                    <div class="text-warning small">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="testimonial-card d-flex flex-column justify-content-between">
+                <div>
+                  <div class="quote-badge"><i class="bi bi-quote"></i></div>
+                  <p class="fw-semibold text-dark mb-4">
+                    "The team combines creativity with performance better than any agency we've worked with."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <img src="assets/images/avatar-rohit.png" alt="Rohit Mehta" class="avatar-circle object-fit-cover">
+                  <div>
+                    <div class="fw-bold small">Rohit Mehta</div>
+                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Founder, Advaita School</div>
+                    <div class="text-warning small">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="testimonial-card d-flex flex-column justify-content-between">
+                <div>
+                  <div class="quote-badge"><i class="bi bi-quote"></i></div>
+                  <p class="fw-semibold text-dark mb-4">
+                    "Their ideas don't just look good—they deliver results."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <img src="assets/images/avatar-priya.png" alt="Dr. Priya Singh" class="avatar-circle object-fit-cover">
+                  <div>
+                    <div class="fw-bold small">Dr. Priya Singh</div>
+                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Founder, Dr. Annu Aesthetics</div>
+                    <div class="text-warning small">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="col">
-            <div class="testimonial-card d-flex flex-column justify-content-between">
-              <div>
-                <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                <p class="fw-semibold text-dark mb-4">
-                  "The team combines creativity with performance better than any agency we've worked with."
-                </p>
-              </div>
-              <div class="d-flex align-items-center gap-3">
-                <img src="assets/images/avatar-rohit.png" alt="Rohit Mehta" class="avatar-circle object-fit-cover">
+          <!-- Slide 1 -->
+          <div class="row row-cols-1 row-cols-md-3 g-4 testimonial-slide d-none" data-slide-panel="1">
+            <div class="col">
+              <div class="testimonial-card d-flex flex-column justify-content-between">
                 <div>
-                  <div class="fw-bold small">Rohit Mehta</div>
-                  <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Founder, Advaita School</div>
-                  <div class="text-warning small">
-                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <div class="quote-badge"><i class="bi bi-quote"></i></div>
+                  <p class="fw-semibold text-dark mb-4">
+                    "Our cost per lead dropped by 60% within the first two months of working with Digiyog."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <span class="avatar-initials bg-success bg-opacity-10 text-success">VK</span>
+                  <div>
+                    <div class="fw-bold small">Vandana Kapoor</div>
+                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Founder, Nutrihut</div>
+                    <div class="text-warning small">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="testimonial-card d-flex flex-column justify-content-between">
+                <div>
+                  <div class="quote-badge"><i class="bi bi-quote"></i></div>
+                  <p class="fw-semibold text-dark mb-4">
+                    "From brand storytelling to high-converting campaigns, they delivered on every metric."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <span class="avatar-initials bg-primary bg-opacity-10 text-primary">AM</span>
+                  <div>
+                    <div class="fw-bold small">Arjun Malhotra</div>
+                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Director, WWOOD by Alakha</div>
+                    <div class="text-warning small">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="testimonial-card d-flex flex-column justify-content-between">
+                <div>
+                  <div class="quote-badge"><i class="bi bi-quote"></i></div>
+                  <p class="fw-semibold text-dark mb-4">
+                    "We saw 150+ admissions in a single season thanks to their targeted digital funnel."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <span class="avatar-initials bg-warning bg-opacity-25 text-warning-emphasis">MN</span>
+                  <div>
+                    <div class="fw-bold small">Meera Nair</div>
+                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Admissions Lead, Shri Ram School</div>
+                    <div class="text-warning small">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="col">
-            <div class="testimonial-card d-flex flex-column justify-content-between">
-              <div>
-                <div class="quote-badge"><i class="bi bi-quote"></i></div>
-                <p class="fw-semibold text-dark mb-4">
-                  "Their ideas don't just look good—they deliver results."
-                </p>
-              </div>
-              <div class="d-flex align-items-center gap-3">
-                <img src="assets/images/avatar-priya.png" alt="Dr. Priya Singh" class="avatar-circle object-fit-cover">
+          <!-- Slide 2 -->
+          <div class="row row-cols-1 row-cols-md-3 g-4 testimonial-slide d-none" data-slide-panel="2">
+            <div class="col">
+              <div class="testimonial-card d-flex flex-column justify-content-between">
                 <div>
-                  <div class="fw-bold small">Dr. Priya Singh</div>
-                  <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Founder, Dr. Annu Aesthetics</div>
-                  <div class="text-warning small">
-                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <div class="quote-badge"><i class="bi bi-quote"></i></div>
+                  <p class="fw-semibold text-dark mb-4">
+                    "Their web and SEO team rebuilt our site for speed and doubled our organic traffic."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <span class="avatar-initials bg-info bg-opacity-10 text-info-emphasis">KV</span>
+                  <div>
+                    <div class="fw-bold small">Karan Verma</div>
+                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Co-Founder, UrbanCraft Living</div>
+                    <div class="text-warning small">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="testimonial-card d-flex flex-column justify-content-between">
+                <div>
+                  <div class="quote-badge"><i class="bi bi-quote"></i></div>
+                  <p class="fw-semibold text-dark mb-4">
+                    "Fast communication, clear reporting, and creative that actually converts."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <span class="avatar-initials bg-danger bg-opacity-10 text-danger">AJ</span>
+                  <div>
+                    <div class="fw-bold small">Ananya Joshi</div>
+                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">Brand Manager, Aura Wellness</div>
+                    <div class="text-warning small">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="testimonial-card d-flex flex-column justify-content-between">
+                <div>
+                  <div class="quote-badge"><i class="bi bi-quote"></i></div>
+                  <p class="fw-semibold text-dark mb-4">
+                    "A rare agency that treats your growth targets like their own."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                  <span class="avatar-initials bg-secondary bg-opacity-10 text-dark">SR</span>
+                  <div>
+                    <div class="fw-bold small">Siddharth Rao</div>
+                    <div class="text-warning-emphasis fw-medium" style="font-size: 0.76rem;">CEO, FinBridge Advisors</div>
+                    <div class="text-warning small">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -511,9 +634,9 @@ require_once __DIR__ . '/includes/header.php';
             <p class="fw-semibold small text-dark mb-4">
               Because the digital world doesn't slow down—and neither should your business.
             </p>
-            <a href="#footer" class="btn btn-pill btn-dy-blue">
+            <button type="button" class="btn btn-pill btn-dy-blue" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Full-Funnel Growth">
               Explore Articles <i class="bi bi-chevron-right small"></i>
-            </a>
+            </button>
           </div>
 
           <div class="col-lg-8">
@@ -529,7 +652,7 @@ require_once __DIR__ . '/includes/header.php';
                   </div>
                   <div class="px-3 pb-3 d-flex align-items-center justify-content-between text-muted small">
                     <span><i class="bi bi-calendar3 me-1"></i> May 28, 2025</span>
-                    <a href="#footer" class="card-arrow-btn" aria-label="Read article"><i class="bi bi-arrow-up-right small"></i></a>
+                    <a href="#footer" class="card-arrow-btn" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Performance Marketing" aria-label="Read article"><i class="bi bi-arrow-up-right small"></i></a>
                   </div>
                 </article>
               </div>
@@ -545,7 +668,7 @@ require_once __DIR__ . '/includes/header.php';
                   </div>
                   <div class="px-3 pb-3 d-flex align-items-center justify-content-between text-muted small">
                     <span><i class="bi bi-calendar3 me-1"></i> May 25, 2025</span>
-                    <a href="#footer" class="card-arrow-btn" aria-label="Read article"><i class="bi bi-arrow-up-right small"></i></a>
+                    <a href="#footer" class="card-arrow-btn" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="SEO Optimization" aria-label="Read article"><i class="bi bi-arrow-up-right small"></i></a>
                   </div>
                 </article>
               </div>
@@ -561,7 +684,7 @@ require_once __DIR__ . '/includes/header.php';
                   </div>
                   <div class="px-3 pb-3 d-flex align-items-center justify-content-between text-muted small">
                     <span><i class="bi bi-calendar3 me-1"></i> May 20, 2025</span>
-                    <a href="#footer" class="card-arrow-btn" aria-label="Read article"><i class="bi bi-arrow-up-right small"></i></a>
+                    <a href="#footer" class="card-arrow-btn" data-bs-toggle="modal" data-bs-target="#proposalModal" data-service="Video Production" aria-label="Read article"><i class="bi bi-arrow-up-right small"></i></a>
                   </div>
                 </article>
               </div>
