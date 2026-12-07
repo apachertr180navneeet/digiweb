@@ -276,11 +276,17 @@ require_once __DIR__ . '/includes/header.php';
           <div class="col-lg-4">
             <span class="eyebrow">Why Choose Us</span>
             <h2 class="fw-bold mb-3">Why Brands Partner <br class="d-none d-xl-inline">With <span class="text-dy-blue">Digiyog.</span></h2>
-            <p class="text-muted mb-0" style="max-width: 310px;">Because your brand deserves more than copy-paste marketing.</p>
+            <p class="text-muted mb-4" style="max-width: 320px;">Because your brand deserves more than copy-paste marketing.</p>
+            <div class="d-inline-flex align-items-center gap-3 px-3 py-2 rounded-pill bg-white border shadow-sm">
+              <span class="badge rounded-pill text-bg-warning fw-bold px-2 py-1">98%</span>
+              <span class="small fw-semibold text-dark">Client Retention &amp; Measurable ROI</span>
+            </div>
           </div>
 
           <div class="col-lg-3 text-center">
-            <img src="assets/images/why-target.png?v=<?= filemtime(__DIR__ . '/assets/images/why-target.png') ?>" alt="Precision marketing target" class="img-fluid mx-auto d-block why-target-img">
+            <div class="why-target-wrap mx-auto">
+              <img src="assets/images/why-target.png?v=<?= filemtime(__DIR__ . '/assets/images/why-target.png') ?>" alt="Precision marketing target" class="img-fluid mx-auto d-block why-target-img">
+            </div>
           </div>
 
           <div class="col-lg-5">
