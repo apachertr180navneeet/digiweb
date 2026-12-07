@@ -349,12 +349,15 @@ require_once __DIR__ . '/includes/header.php';
                   <stop offset="100%" stop-color="#F59E0B" stop-opacity="1"/>
                 </linearGradient>
               </defs>
-              <path d="M -30 296 C 40 296, 76 302, 112 302 C 175 302, 198 312, 234 309 C 275 306, 305 284, 335 284 C 388 284, 418 294, 460 291 C 502 288, 528 266, 558 266 C 612 266, 640 276, 682 273 C 724 270, 750 248, 781 248 C 835 248, 864 258, 906 255 C 948 252, 974 230, 1004 230 C 1072 230, 1132 242, 1164 218 C 1185 200, 1185 110, 1188 18"
+              <path d="M -30 296 C 40 296, 76 302, 112 302 C 175 302, 198 312, 234 309 C 275 306, 305 284, 335 284 C 388 284, 418 294, 460 291 C 502 288, 528 266, 558 266 C 612 266, 640 276, 682 273 C 724 270, 750 248, 781 248 C 835 248, 864 258, 906 255 C 948 252, 974 230, 1004 230 C 1072 230, 1130 242, 1158 214 C 1176 196, 1168 112, 1178 34"
                     fill="none" stroke="url(#processWaveGrad)" stroke-width="5.5" stroke-linecap="round"/>
+              <!-- Subtle Sparkles near Rocket -->
+              <path d="M1146 62 L1148 68 L1154 70 L1148 72 L1146 78 L1144 72 L1138 70 L1144 68 Z" fill="#FACC15" opacity="0.85"/>
+              <path d="M1156 32 L1157.5 36 L1161.5 37.5 L1157.5 39 L1156 43 L1154.5 39 L1150.5 37.5 L1154.5 36 Z" fill="#60A5FA" opacity="0.8"/>
             </svg>
             <!-- Colorful Rocket at Top Right -->
             <svg viewBox="0 0 64 64" class="process-rocket-svg" aria-hidden="true">
-              <g transform="rotate(32 32 32)">
+              <g transform="rotate(18 32 32)">
                 <path d="M26 44 L18 52 L22 36 Z" fill="#EF4444" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
                 <path d="M38 44 L46 52 L42 36 Z" fill="#EF4444" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
                 <path d="M32 6 C22 16, 20 30, 24 44 L40 44 C44 30, 42 16, 32 6 Z" fill="#1D4ED8" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
