@@ -328,79 +328,130 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- 8. Our Process Section -->
-    <section id="process" class="py-5 bg-dy-tint">
-      <div class="container pb-lg-3 process-wrap reveal">
-        <div class="mb-5">
+    <section id="process" class="py-5 bg-dy-tint overflow-hidden">
+      <div class="container pb-lg-4 process-wrap reveal">
+        <div class="mb-5 pb-lg-3">
           <span class="eyebrow">Our Process</span>
-          <h2 class="fw-bold mb-1">From Idea To Impact.</h2>
+          <h2 class="fw-bold mb-1">From Idea To <span class="text-dy-blue">Impact.</span></h2>
           <p class="text-muted small mb-0">Simple. Transparent. Effective.</p>
         </div>
 
-        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4 position-relative" style="z-index: 2;">
-          <div class="col">
-            <div class="process-step-card">
-              <span class="step-badge">01</span>
-              <div class="step-icon"><i class="bi bi-search"></i></div>
-              <h3 class="h6 fw-bold">Understand</h3>
-              <p class="text-muted small mb-0">We learn your business, audience, and goals.</p>
-            </div>
+        <div class="process-stage position-relative">
+          <!-- Ascending Wave Connector + Rocket (Desktop) -->
+          <div class="process-wave-layer d-none d-lg-block" aria-hidden="true">
+            <svg viewBox="0 0 1200 240" preserveAspectRatio="none" class="w-100 h-100 overflow-visible">
+              <defs>
+                <linearGradient id="processWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#93C5FD" stop-opacity="0"/>
+                  <stop offset="10%" stop-color="#3B82F6" stop-opacity="1"/>
+                  <stop offset="80%" stop-color="#2563EB" stop-opacity="1"/>
+                  <stop offset="89%" stop-color="#FACC15" stop-opacity="1"/>
+                  <stop offset="100%" stop-color="#F59E0B" stop-opacity="1"/>
+                </linearGradient>
+              </defs>
+              <path d="M -30 198 C 40 198, 76 202, 114 202 C 180 202, 200 210, 238 208 C 280 205, 310 184, 342 184 C 395 184, 425 192, 468 189 C 510 186, 538 166, 570 166 C 625 166, 655 174, 698 171 C 740 168, 768 148, 798 148 C 855 148, 885 156, 926 153 C 968 150, 996 130, 1026 130 C 1090 130, 1138 138, 1166 122 C 1184 110, 1186 68, 1188 22"
+                    fill="none" stroke="url(#processWaveGrad)" stroke-width="5.5" stroke-linecap="round"/>
+            </svg>
+            <!-- Colorful Rocket at Top Right -->
+            <svg viewBox="0 0 64 64" class="process-rocket-svg" aria-hidden="true">
+              <g transform="rotate(32 32 32)">
+                <path d="M26 44 L18 52 L22 36 Z" fill="#EF4444" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M38 44 L46 52 L42 36 Z" fill="#EF4444" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M32 6 C22 16, 20 30, 24 44 L40 44 C44 30, 42 16, 32 6 Z" fill="#1D4ED8" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M32 6 C27 12, 24 18, 23 24 L41 24 C40 18, 37 12, 32 6 Z" fill="#3B82F6"/>
+                <circle cx="32" cy="27" r="6" fill="#FACC15" stroke="#FFFFFF" stroke-width="2"/>
+                <path d="M27 44 L37 44 L32 56 Z" fill="#F59E0B"/>
+              </g>
+            </svg>
           </div>
 
-          <div class="col">
-            <div class="process-step-card process-step-2">
-              <span class="step-badge">02</span>
-              <div class="step-icon"><i class="bi bi-map"></i></div>
-              <h3 class="h6 fw-bold">Strategize</h3>
-              <p class="text-muted small mb-0">We build a custom roadmap for growth.</p>
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4 position-relative" style="z-index: 2;">
+            <div class="col">
+              <div class="process-step-card process-step-1">
+                <span class="step-badge">01.</span>
+                <div class="step-icon-svg">
+                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none" aria-hidden="true">
+                    <circle cx="21" cy="21" r="11" fill="#E0EAFF" stroke="#1E293B" stroke-width="2.2"/>
+                    <circle cx="21" cy="21" r="7" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.4"/>
+                    <line x1="29.5" y1="29.5" x2="39" y2="39" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/>
+                    <line x1="31.5" y1="31.5" x2="38.5" y2="38.5" stroke="#60A5FA" stroke-width="1.4" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Understand</h3>
+                <p class="text-muted small mb-0">We learn your business, audience, and goals.</p>
+                <span class="step-node">1</span>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="process-step-card process-step-2">
+                <span class="step-badge">02.</span>
+                <div class="step-icon-svg">
+                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none" aria-hidden="true">
+                    <path d="M15 39 H33 L31 34 H17 Z" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M19 34 C19 27, 23 24, 23 20 C20 21, 16 21, 15 18 C14 15, 19 11, 24 9 L26 6 L29 10 C33 12, 34 18, 32 24 C30 28, 30 31, 31 34 Z" fill="#E0EAFF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+                    <circle cx="22" cy="14" r="1.4" fill="#1E293B"/>
+                  </svg>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Strategize</h3>
+                <p class="text-muted small mb-0">We build a custom roadmap for growth.</p>
+                <span class="step-node">2</span>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="process-step-card process-step-3">
+                <span class="step-badge">03.</span>
+                <div class="step-icon-svg">
+                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none" aria-hidden="true">
+                    <polygon points="24,8 38,16 24,24 10,16" fill="#E0EAFF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+                    <polygon points="10,16 24,24 24,40 10,32" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+                    <polygon points="38,16 24,24 24,40 38,32" fill="#3B82F6" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Create</h3>
+                <p class="text-muted small mb-0">Design, content, campaigns, and experiences come to life.</p>
+                <span class="step-node">3</span>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="process-step-card process-step-4">
+                <span class="step-badge">04.</span>
+                <div class="step-icon-svg">
+                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none" aria-hidden="true">
+                    <path d="M35 13 C26 13, 19 19, 16 27 L21 32 C29 29, 35 22, 35 13 Z" fill="#E0EAFF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M16 27 L10 28 L14 22 Z" fill="#93C5FD" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+                    <path d="M21 32 L20 38 L26 34 Z" fill="#93C5FD" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+                    <circle cx="27" cy="21" r="2.6" fill="#60A5FA" stroke="#1E293B" stroke-width="1.6"/>
+                    <path d="M14 34 L10 38" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Launch</h3>
+                <p class="text-muted small mb-0">We execute across the right channels.</p>
+                <span class="step-node">4</span>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="process-step-card process-step-5">
+                <span class="step-badge">05.</span>
+                <div class="step-icon-svg">
+                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none" aria-hidden="true">
+                    <circle cx="24" cy="24" r="16" fill="#E0EAFF" stroke="#1E293B" stroke-width="2"/>
+                    <rect x="15" y="26" width="4" height="7" rx="1" fill="#60A5FA" stroke="#1E293B" stroke-width="1.4"/>
+                    <rect x="22" y="22" width="4" height="11" rx="1" fill="#3B82F6" stroke="#1E293B" stroke-width="1.4"/>
+                    <rect x="29" y="18" width="4" height="15" rx="1" fill="#1D4ED8" stroke="#1E293B" stroke-width="1.4"/>
+                    <path d="M15 21 L22 16 L26 18 L33 12" stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <polyline points="29,12 33,12 33,16" stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Optimize</h3>
+                <p class="text-muted small mb-0">Continuous improvements to maximize results.</p>
+                <span class="step-node">5</span>
+              </div>
             </div>
           </div>
-
-          <div class="col">
-            <div class="process-step-card process-step-3">
-              <span class="step-badge">03</span>
-              <div class="step-icon"><i class="bi bi-brush"></i></div>
-              <h3 class="h6 fw-bold">Create</h3>
-              <p class="text-muted small mb-0">Design, content, campaigns, and experiences come to life.</p>
-            </div>
-          </div>
-
-          <div class="col">
-            <div class="process-step-card process-step-4">
-              <span class="step-badge">04</span>
-              <div class="step-icon"><i class="bi bi-rocket-takeoff"></i></div>
-              <h3 class="h6 fw-bold">Launch</h3>
-              <p class="text-muted small mb-0">We execute across the right channels.</p>
-            </div>
-          </div>
-
-          <div class="col">
-            <div class="process-step-card process-step-5">
-              <span class="step-badge">05</span>
-              <div class="step-icon"><i class="bi bi-bar-chart-line"></i></div>
-              <h3 class="h6 fw-bold">Optimize</h3>
-              <p class="text-muted small mb-0">Continuous improvements to maximize results.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Ascending Wave Connector + Rocket (Desktop) -->
-        <div class="d-none d-lg-block mt-2">
-          <svg viewBox="0 0 1100 55" class="w-100 h-auto" aria-hidden="true">
-            <defs>
-              <linearGradient id="processLine" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#0B57D0"/>
-                <stop offset="70%" stop-color="#2563EB"/>
-                <stop offset="100%" stop-color="#FACC15"/>
-              </linearGradient>
-            </defs>
-            <path d="M 40 42 Q 260 48, 480 34 T 940 20 Q 1030 16, 1075 6" fill="none" stroke="url(#processLine)" stroke-width="4" stroke-linecap="round"/>
-            <circle cx="105" cy="43" r="5" fill="#0B57D0"/>
-            <circle cx="325" cy="40" r="5" fill="#0B57D0"/>
-            <circle cx="545" cy="31" r="5" fill="#2563EB"/>
-            <circle cx="765" cy="24" r="5" fill="#2563EB"/>
-            <circle cx="980" cy="17" r="5" fill="#EAB308"/>
-            <text x="1078" y="16" font-size="18">🚀</text>
-          </svg>
         </div>
       </div>
     </section>
