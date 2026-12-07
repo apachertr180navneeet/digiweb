@@ -4,10 +4,10 @@
       <div class="row g-4 pb-5">
         <div class="col-lg-3">
           <div class="d-flex align-items-center gap-2 mb-3">
-            <span class="brand-mark">D</span>
+            <img src="assets/images/logo-digiyog-d.png" alt="Digiyog" width="38" height="38" class="flex-shrink-0">
             <div class="lh-1">
-              <div class="fw-bold text-white font-display">DIGIYOG</div>
-              <div class="text-white-50" style="font-size: 0.62rem; letter-spacing: 0.08em;">TECHNOSOFT</div>
+              <div class="fw-bold text-white font-display" style="font-size: 1.1rem;">DIGIYOG<sup style="font-size: 0.55rem; font-weight: 600;">&reg;</sup></div>
+              <div class="text-white-50 fw-semibold" style="font-size: 0.58rem; letter-spacing: 0.14em;">TECHNOSOFT</div>
             </div>
           </div>
           <p class="small fw-semibold text-white mb-2">Digital Marketing &amp; Technology Agency</p>

@@ -36,7 +36,7 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 .bg-dy-navy {
-  background-color: var(--dy-navy) !important;
+  background: radial-gradient(circle at 85% 20%, #132D56 0%, #07152B 72%) !important;
 }
 
 .bg-dy-tint {
@@ -59,10 +59,10 @@ h1, h2, h3, h4, h5, h6, .font-display {
 .eyebrow::before {
   content: "";
   display: inline-block;
-  width: 20px;
-  height: 2px;
-  background-color: var(--dy-blue);
-  border-radius: 2px;
+  width: 24px;
+  height: 7px;
+  background-color: var(--dy-yellow);
+  border-radius: 99px;
 }
 
 .eyebrow-light {
@@ -131,13 +131,40 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 /* Navbar */
+header.sticky-top {
+  background: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
 .navbar {
-  min-height: 68px;
+  min-height: 70px;
   transition: box-shadow 0.25s ease;
 }
 
 .navbar.scrolled {
-  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.navbar .dropdown-menu {
+  padding: 0.5rem;
+  min-width: 230px;
+  border: 1px solid rgba(226, 232, 240, 0.8) !important;
+}
+
+.navbar .dropdown-item {
+  border-radius: 8px;
+  padding: 0.5rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--dy-text-dark);
+  transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #EFF5FF;
+  color: var(--dy-blue);
+  transform: translateX(3px);
 }
 
 .brand-mark {
@@ -673,9 +700,11 @@ h1, h2, h3, h4, h5, h6, .font-display {
 
 /* Footer */
 .site-footer {
-  background-color: var(--dy-navy);
+  background: linear-gradient(180deg, #091B38 0%, #050F20 100%);
   color: #CBD5E1;
-  padding-top: 4rem;
+  padding-top: 4.5rem;
+  position: relative;
+  border-top: 3px solid var(--dy-yellow);
 }
 
 .site-footer a:not(.btn) {
@@ -707,10 +736,11 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 .newsletter-bar {
-  background: linear-gradient(90deg, #0D203E 0%, #112A52 100%);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 16px;
-  padding: 1.25rem 1.5rem;
+  background: linear-gradient(90deg, #0E2549 0%, #153463 100%);
+  border: 1px solid rgba(255, 212, 38, 0.22);
+  border-radius: 18px;
+  padding: 1.35rem 1.65rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
 }
 
 /* Scroll Reveal & Site-Wide Animations */
