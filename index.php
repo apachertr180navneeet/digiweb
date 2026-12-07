@@ -328,16 +328,25 @@ require_once __DIR__ . '/includes/header.php';
 
           <div class="col-lg-3 text-center">
             <div class="why-target-wrap mx-auto">
+              <!-- Back half of orbital ring (behind target) -->
+              <svg viewBox="0 0 280 120" class="why-target-orbit why-target-orbit-back" aria-hidden="true">
+                <g transform="rotate(-14 140 60)">
+                  <path d="M 14 60 A 126 34 0 0 1 266 60" fill="none" stroke="#FACC15" stroke-width="2.5" stroke-opacity="0.45"/>
+                </g>
+              </svg>
               <img src="assets/images/why-target.png?v=<?= filemtime(__DIR__ . '/assets/images/why-target.png') ?>" alt="Precision marketing target" class="img-fluid mx-auto d-block why-target-img">
-              <svg viewBox="0 0 280 120" class="why-target-orbit" aria-hidden="true">
+              <!-- Front half of orbital ring (in front of target) -->
+              <svg viewBox="0 0 280 120" class="why-target-orbit why-target-orbit-front" aria-hidden="true">
                 <defs>
                   <linearGradient id="orbitGold" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#FACC15" stop-opacity="0.15"/>
-                    <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.95"/>
-                    <stop offset="100%" stop-color="#FACC15" stop-opacity="0.2"/>
+                    <stop offset="0%" stop-color="#FACC15" stop-opacity="0.35"/>
+                    <stop offset="50%" stop-color="#F59E0B" stop-opacity="1"/>
+                    <stop offset="100%" stop-color="#FACC15" stop-opacity="0.35"/>
                   </linearGradient>
                 </defs>
-                <ellipse cx="140" cy="60" rx="126" ry="34" transform="rotate(-14 140 60)" fill="none" stroke="url(#orbitGold)" stroke-width="2.5"/>
+                <g transform="rotate(-14 140 60)">
+                  <path d="M 14 60 A 126 34 0 0 0 266 60" fill="none" stroke="url(#orbitGold)" stroke-width="3" stroke-linecap="round"/>
+                </g>
               </svg>
             </div>
           </div>
