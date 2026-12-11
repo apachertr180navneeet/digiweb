@@ -61,8 +61,27 @@ document.addEventListener('DOMContentLoaded', () => {
     revealItems.forEach((el) => el.classList.add('is-visible'));
   }
 
-  // Case study metric count-up animation
+  // Hero growth stat (+312%) count-up animation
+  const heroStatVal = document.querySelector('.hero-stat-card .stat-value[data-target]');
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (heroStatVal && !prefersReducedMotion) {
+    const target = parseInt(heroStatVal.getAttribute('data-target') || '312', 10);
+    const duration = 1000;
+    const startTime = performance.now();
+    const animateHeroStat = (now) => {
+      const progress = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      heroStatVal.textContent = `+${Math.round(target * eased)}%`;
+      if (progress < 1) {
+        requestAnimationFrame(animateHeroStat);
+      } else {
+        heroStatVal.textContent = `+${target}%`;
+      }
+    };
+    requestAnimationFrame(animateHeroStat);
+  }
+
+  // Case study metric count-up animation
   const metricEls = document.querySelectorAll('#case-studies .case-card .fs-3');
   if (!prefersReducedMotion && 'IntersectionObserver' in window && metricEls.length) {
     const metricObserver = new IntersectionObserver(

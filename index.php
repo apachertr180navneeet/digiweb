@@ -33,8 +33,118 @@ require_once __DIR__ . '/includes/header.php';
             </div>
           </div>
 
-          <div class="col-lg-6 text-center">
-            <img src="assets/images/hero-funnel.png" alt="Attract Engage Convert Grow Marketing Funnel" class="img-fluid w-100 rounded-4 hero-funnel-float" style="max-width: 540px;">
+          <div class="col-lg-6">
+            <div class="hero-funnel-scene" aria-label="Attract, Engage, Convert, Grow Marketing Funnel">
+              <div class="funnel-ambient-glow" aria-hidden="true"></div>
+
+              <!-- Floating Platform Badges -->
+              <div class="funnel-badge funnel-badge--gads" title="Google Ads">
+                <svg viewBox="0 0 36 36" width="26" height="26" aria-hidden="true">
+                  <path d="M23.5 6.5a3.2 3.2 0 0 1 4.4 1.2l5.2 9a3.2 3.2 0 1 1-5.5 3.2l-5.2-9a3.2 3.2 0 0 1 1.1-4.4z" fill="#4285F4"/>
+                  <path d="M12.5 6.5a3.2 3.2 0 0 1 4.4 1.2l10.4 18a3.2 3.2 0 1 1-5.5 3.2l-10.4-18a3.2 3.2 0 0 1 1.1-4.4z" fill="#FBBC04"/>
+                  <circle cx="9.8" cy="25.8" r="3.4" fill="#34A853"/>
+                </svg>
+              </div>
+
+              <div class="funnel-badge funnel-badge--ig" title="Instagram">
+                <svg viewBox="0 0 36 36" width="26" height="26" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#FEDA75"/>
+                      <stop offset="30%" stop-color="#FA7E1E"/>
+                      <stop offset="65%" stop-color="#D62976"/>
+                      <stop offset="100%" stop-color="#4F5BD5"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="3" y="3" width="30" height="30" rx="8.5" fill="url(#igGrad)"/>
+                  <rect x="8.5" y="8.5" width="19" height="19" rx="5.5" fill="none" stroke="#fff" stroke-width="2.2"/>
+                  <circle cx="18" cy="18" r="4.5" fill="none" stroke="#fff" stroke-width="2.2"/>
+                  <circle cx="24" cy="12" r="1.4" fill="#fff"/>
+                </svg>
+              </div>
+
+              <div class="funnel-badge funnel-badge--meta" title="Meta Ads">
+                <svg viewBox="0 0 40 28" width="28" height="20" aria-hidden="true">
+                  <path d="M11.2 5C6.8 5 4 9.1 4 14c0 4.6 2.6 8.2 6.5 8.2 3.3 0 5.7-2.2 9.5-8.2 3.8 6 6.2 8.2 9.5 8.2 3.9 0 6.5-3.6 6.5-8.2 0-4.9-2.8-9-7.2-9-3.2 0-5.6 2.3-8.8 7-3.2-4.7-5.6-7-8.8-7zm0 3.6c1.9 0 3.6 1.7 6.3 5.5-2.6 3.7-4.3 4.8-6.3 4.8-2.1 0-3.5-1.9-3.5-4.9 0-3.1 1.4-5.4 3.5-5.4zm17.6 0c2.1 0 3.5 2.3 3.5 5.4 0 3-1.4 4.9-3.5 4.9-2 0-3.7-1.1-6.3-4.8 2.7-3.8 4.4-5.5 6.3-5.5z" fill="#0668E1"/>
+                </svg>
+              </div>
+
+              <div class="funnel-badge funnel-badge--li" title="LinkedIn">
+                <svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+                  <rect width="36" height="36" rx="9" fill="#0A66C2"/>
+                  <path d="M11.6 14.8v11.4H8V14.8h3.6zm.2-3.4a2.1 2.1 0 1 1-4.1 0 2.1 2.1 0 0 1 4.1 0zM28 19.7v6.5h-3.6v-6c0-1.5-.5-2.5-1.9-2.5-1 0-1.7.7-2 1.4-.1.2-.1.6-.1.9v6.2h-3.6s.1-10 0-11.4h3.6v1.6c.5-.8 1.4-1.9 3.3-1.9 2.4 0 4.3 1.6 4.3 5.2z" fill="#fff"/>
+                </svg>
+              </div>
+
+              <div class="funnel-badge funnel-badge--yt" title="YouTube">
+                <svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true">
+                  <rect width="44" height="32" rx="8.5" fill="#FF0000"/>
+                  <path d="M18 10.2l10.2 5.8L18 21.8V10.2z" fill="#fff"/>
+                </svg>
+              </div>
+
+              <!-- Growth Metric Card -->
+              <div class="hero-stat-card">
+                <div class="stat-label">Growth</div>
+                <div class="stat-value" data-target="312">+312%</div>
+                <div class="stat-bars" aria-hidden="true">
+                  <span style="height: 28%;"></span>
+                  <span style="height: 44%;"></span>
+                  <span style="height: 60%;"></span>
+                  <span style="height: 78%;"></span>
+                  <span style="height: 100%;"></span>
+                </div>
+              </div>
+
+              <!-- 3D Marketing Funnel Stack -->
+              <div class="funnel-stack">
+                <div class="funnel-rim" aria-hidden="true"></div>
+
+                <div class="funnel-tier funnel-tier--attract">
+                  <div class="funnel-tier-inner">
+                    <i class="bi bi-people-fill funnel-tier-icon" aria-hidden="true"></i>
+                    <div class="funnel-tier-text">
+                      <span class="funnel-tier-title">Attract</span>
+                      <span class="funnel-tier-sub">(Right Audience)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="funnel-tier funnel-tier--engage">
+                  <div class="funnel-tier-inner">
+                    <i class="bi bi-bullseye funnel-tier-icon" aria-hidden="true"></i>
+                    <div class="funnel-tier-text">
+                      <span class="funnel-tier-title">Engage</span>
+                      <span class="funnel-tier-sub">(Quality Leads)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="funnel-tier funnel-tier--convert">
+                  <div class="funnel-tier-inner">
+                    <i class="bi bi-funnel funnel-tier-icon" aria-hidden="true"></i>
+                    <div class="funnel-tier-text">
+                      <span class="funnel-tier-title">Convert</span>
+                      <span class="funnel-tier-sub">Ideal Customers</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="funnel-tier funnel-tier--grow">
+                  <div class="funnel-tier-inner">
+                    <i class="bi bi-hearts funnel-tier-icon" aria-hidden="true"></i>
+                    <div class="funnel-tier-text">
+                      <span class="funnel-tier-title">Grow</span>
+                      <span class="funnel-tier-sub">Loyal Customers</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="funnel-pedestal" aria-hidden="true"></div>
+              </div>
+
+              <span class="funnel-sparkle" aria-hidden="true"></span>
+            </div>
           </div>
         </div>
       </div>
@@ -76,7 +186,25 @@ require_once __DIR__ . '/includes/header.php';
       <div class="container reveal">
         <div class="row align-items-center g-4">
           <div class="col-lg-5">
-            <img src="assets/images/about-team.png" alt="DigiYog Technosoft team collaborating — Strategy + Creativity + Technology = Growth" class="img-fluid w-100">
+            <div class="about-visual-wrap">
+              <img src="assets/images/about-team.png" alt="DigiYog Technosoft team collaborating" class="img-fluid w-100">
+              <div class="about-growth-badge">
+                <div class="about-growth-icon" aria-hidden="true">
+                  <svg viewBox="0 0 40 36" width="34" height="30">
+                    <circle cx="19" cy="19" r="14" fill="#FEF3C7"/>
+                    <rect x="7" y="21" width="5" height="9" rx="1.2" fill="#0B1B36"/>
+                    <rect x="14.5" y="16" width="5" height="14" rx="1.2" fill="#0B1B36"/>
+                    <rect x="22" y="10" width="5" height="20" rx="1.2" fill="#D9A326"/>
+                    <path d="M5 19 Q17 16 28 4" fill="none" stroke="#0B1B36" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M23.5 3.8 L28.5 3.5 L27.8 8.5" fill="none" stroke="#0B1B36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="about-growth-text">
+                  <span>Strategy + Creativity</span>
+                  <span>+ Technology = Growth</span>
+                </div>
+              </div>
+            </div>
           </div>
 
           <div class="col-lg-7">

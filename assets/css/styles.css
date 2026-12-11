@@ -250,82 +250,322 @@ header.sticky-top {
   color: #ffffff;
 }
 
-@keyframes floatDownToUp {
-  0% {
-    transform: translateY(12px);
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0);
   }
   50% {
-    transform: translateY(-12px);
-  }
-  100% {
-    transform: translateY(12px);
+    transform: translateY(-8px);
   }
 }
 
-.hero-funnel-float {
-  animation: floatDownToUp 10s ease-in-out infinite;
-  will-change: transform;
-  -webkit-mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000000 72%, transparent 100%);
-  mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000000 72%, transparent 100%);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-funnel-float {
-    animation: none;
-  }
-}
-
-.hero-visual-wrap {
+.hero-funnel-scene {
   position: relative;
-  max-width: 490px;
+  max-width: 520px;
+  min-height: 390px;
   margin: 0 auto;
-  padding: 1rem 0.5rem;
+  padding: 2.2rem 1rem 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
 }
 
-.floating-badge-icon {
+.funnel-ambient-glow {
   position: absolute;
-  width: 42px;
-  height: 42px;
-  border-radius: 11px;
+  inset: 8% 10% 4%;
+  background: radial-gradient(circle at 50% 48%, rgba(147, 197, 253, 0.45) 0%, rgba(219, 234, 254, 0.35) 45%, transparent 75%);
+  filter: blur(18px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* 3D Funnel Stack */
+.funnel-stack {
+  position: relative;
+  width: 290px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+  filter: drop-shadow(0 18px 28px rgba(15, 23, 42, 0.14));
+}
+
+.funnel-rim {
+  width: 290px;
+  height: 54px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 58%, #163C96 0%, #2457C7 56%, #4A83F3 100%);
+  border: 5px solid #5D94FA;
+  box-shadow:
+    inset 0 10px 18px rgba(7, 21, 43, 0.38),
+    0 4px 10px rgba(11, 87, 208, 0.25);
+  margin-bottom: -27px;
+  position: relative;
+  z-index: 5;
+}
+
+.funnel-tier {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), filter 0.28s ease;
+  cursor: default;
+}
+
+.funnel-tier:hover {
+  transform: scale(1.035);
+  filter: brightness(1.05);
+}
+
+.funnel-tier-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  transform: translateY(4px);
+}
+
+.funnel-tier-icon {
+  font-size: 1.35rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.funnel-tier-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1.12;
+}
+
+.funnel-tier-title {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.015em;
+}
+
+.funnel-tier-sub {
+  font-size: 0.68rem;
+  font-weight: 500;
+  opacity: 0.92;
+}
+
+/* Tier 1: Attract */
+.funnel-tier--attract {
+  width: 290px;
+  height: 76px;
+  padding-top: 16px;
+  background: linear-gradient(90deg, #3A75E8 0%, #2B62D9 28%, #1E4EB8 74%, #2B62D9 100%);
+  clip-path: polygon(0 0, 100% 0, 89% 100%, 11% 100%);
+  color: #ffffff;
+  z-index: 4;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Tier 2: Engage */
+.funnel-tier--engage {
+  width: 226px;
+  height: 66px;
+  background: linear-gradient(90deg, #346CE0 0%, #2458CA 28%, #1945A8 75%, #2458CA 100%);
+  clip-path: polygon(0 0, 100% 0, 87% 100%, 13% 100%);
+  color: #ffffff;
+  z-index: 3;
+  box-shadow: inset 0 4px 8px rgba(7, 21, 43, 0.16);
+}
+
+/* Tier 3: Convert */
+.funnel-tier--convert {
+  width: 168px;
+  height: 62px;
+  background: linear-gradient(90deg, #FCD34D 0%, #F59E0B 30%, #D97706 78%, #F59E0B 100%);
+  clip-path: polygon(0 0, 100% 0, 85% 100%, 15% 100%);
+  color: #0F172A;
+  z-index: 2;
+  border-top: 2px solid rgba(255, 255, 255, 0.45);
+}
+
+.funnel-tier--convert .funnel-tier-icon {
+  color: #ffffff;
+  filter: drop-shadow(0 1px 2px rgba(15, 23, 42, 0.2));
+}
+
+.funnel-tier--convert .funnel-tier-title {
+  font-size: 0.96rem;
+}
+
+.funnel-tier--convert .funnel-tier-sub {
+  font-size: 0.62rem;
+  color: #1E293B;
+}
+
+/* Tier 4: Grow */
+.funnel-tier--grow {
+  width: 118px;
+  height: 54px;
+  background: linear-gradient(90deg, #FEF08A 0%, #FACC15 30%, #EAB308 78%, #FACC15 100%);
+  clip-path: polygon(0 0, 100% 0, 82% 100%, 18% 100%);
+  color: #0F172A;
+  z-index: 1;
+  border-top: 2px solid rgba(255, 255, 255, 0.55);
+}
+
+.funnel-tier--grow .funnel-tier-icon {
+  font-size: 1.05rem;
+  color: #ffffff;
+  filter: drop-shadow(0 1px 2px rgba(15, 23, 42, 0.18));
+}
+
+.funnel-tier--grow .funnel-tier-title {
+  font-size: 0.88rem;
+}
+
+.funnel-tier--grow .funnel-tier-sub {
+  font-size: 0.55rem;
+  color: #1E293B;
+}
+
+/* White 3D Pedestal */
+.funnel-pedestal {
+  position: relative;
+  width: 162px;
+  height: 26px;
+  margin-top: -6px;
+  border-radius: 0 0 81px 81px / 0 0 18px 18px;
+  background: linear-gradient(90deg, #E2E8F0 0%, #F8FAFC 32%, #CBD5E1 85%, #E2E8F0 100%);
+  box-shadow: 0 14px 24px rgba(59, 130, 246, 0.24);
+  z-index: 0;
+}
+
+.funnel-pedestal::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 0;
+  width: 100%;
+  height: 24px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 55%, #E2E8F0 0%, #FFFFFF 65%);
+  box-shadow: inset 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+
+/* Floating Platform Badges */
+.funnel-badge {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
   background: #ffffff;
-  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.12);
+  border: 1px solid rgba(226, 232, 240, 0.7);
   display: grid;
   place-items: center;
-  font-size: 1.15rem;
-  z-index: 3;
+  z-index: 4;
+  animation: floatGentle 6s ease-in-out infinite;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.badge-gads { top: 8%; left: 10%; color: #0B57D0; }
-.badge-ig { top: 29%; left: 4%; color: #E1306C; }
-.badge-meta { top: 53%; left: 2%; color: #0668E1; }
-.badge-li { bottom: 13%; left: 13%; color: #0A66C2; }
-.badge-yt { bottom: 15%; right: 6%; color: #FF0000; }
+.funnel-badge:hover {
+  box-shadow: 0 16px 32px rgba(11, 87, 208, 0.18);
+}
 
+.funnel-badge--gads { top: 8%; left: 6%; animation-delay: 0s; }
+.funnel-badge--ig { top: 30%; left: 13%; animation-delay: -1.4s; }
+.funnel-badge--meta { top: 53%; left: 8%; animation-delay: -2.8s; }
+.funnel-badge--li {
+  bottom: 13%;
+  left: 19%;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  animation-delay: -4.1s;
+}
+.funnel-badge--yt {
+  bottom: 14%;
+  right: 12%;
+  width: 48px;
+  height: 36px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: 0 10px 22px rgba(239, 68, 68, 0.25);
+  animation-delay: -2.1s;
+}
+
+/* Growth Stat Card */
 .hero-stat-card {
   position: absolute;
-  top: 24%;
-  right: 0;
+  top: 29%;
+  right: 2%;
   background: #ffffff;
-  border-radius: 14px;
-  padding: 0.7rem 0.9rem;
-  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.11);
-  border: 1px solid var(--dy-border);
-  z-index: 3;
-  min-width: 116px;
+  border-radius: 16px;
+  padding: 0.75rem 0.95rem 0.85rem;
+  box-shadow: 0 16px 34px rgba(15, 23, 42, 0.11);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  z-index: 4;
+  min-width: 124px;
+  text-align: left;
+  animation: floatGentle 7s ease-in-out -1s infinite;
+}
+
+.hero-stat-card .stat-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--dy-text-muted);
+  line-height: 1.1;
+}
+
+.hero-stat-card .stat-value {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: #0F172A;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
 }
 
 .stat-bars {
   display: flex;
   align-items: flex-end;
   gap: 5px;
-  height: 26px;
-  margin-top: 6px;
+  height: 34px;
+  margin-top: 8px;
 }
 
 .stat-bars span {
   flex: 1;
-  background: var(--dy-yellow);
-  border-radius: 3px 3px 0 0;
+  background: linear-gradient(180deg, #FCD34D 0%, #EAB308 100%);
+  border-radius: 3px;
+}
+
+.funnel-sparkle {
+  position: absolute;
+  right: 8%;
+  bottom: 8%;
+  width: 22px;
+  height: 22px;
+  background: rgba(255, 255, 255, 0.85);
+  clip-path: polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+@media (max-width: 575.98px) {
+  .hero-funnel-scene {
+    transform: scale(0.84);
+    transform-origin: center top;
+    margin-bottom: -48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .funnel-badge,
+  .hero-stat-card {
+    animation: none;
+  }
 }
 
 /* Client Strip */
@@ -358,6 +598,69 @@ header.sticky-top {
 /* About Section */
 .eyebrow-yellow::before {
   background-color: var(--dy-yellow);
+}
+
+.about-visual-wrap {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.about-growth-badge {
+  position: absolute;
+  left: 4%;
+  bottom: 4%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 0.65rem 1.25rem 0.65rem 0.9rem;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+  border: 1px solid rgba(226, 232, 240, 0.75);
+  z-index: 2;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-growth-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.16);
+}
+
+.about-growth-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.about-growth-text {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 0.84rem;
+  line-height: 1.25;
+  color: #0B1B36;
+  white-space: nowrap;
+}
+
+@media (max-width: 575.98px) {
+  .about-growth-badge {
+    left: 2%;
+    bottom: 2%;
+    padding: 0.45rem 0.95rem 0.45rem 0.7rem;
+    gap: 0.5rem;
+  }
+
+  .about-growth-icon svg {
+    width: 26px;
+    height: 23px;
+  }
+
+  .about-growth-text {
+    font-size: 0.74rem;
+  }
 }
 
 .about-mini-card {
@@ -1257,8 +1560,8 @@ header.sticky-top {
     padding: 2.25rem 0 2rem;
   }
 
-  .hero-funnel-float {
-    max-width: 420px;
+  .hero-funnel-scene {
+    max-width: 460px;
     margin-inline: auto;
   }
 
